@@ -1,0 +1,12 @@
+# Site skills
+
+Install each from `skills/<name>/SKILL.md` in the AOS pack as a real skill file, word for word. Never as a link.
+
+- team-rules
+- owner-card
+- page-builder
+- search-watcher
+- freshness-checker
+- site-gardener
+- site-routines
+- template-self-check

@@ -1,0 +1,21 @@
+# Changelog
+
+One line per change: `bot or skill: what changed`. The Factory reads this each Monday.
+
+## v0.3 (draft, not released)
+- team: fourteen bots. Zero Human core added: Engineering (only code bot; Site now hands code to it), Files, and the Assistant split into Communications and Calendar (Assistant retired, kept in bots/_retired). Session 2 bots: Analytics, Social, Courses.
+- setup: two sessions. Session 2 runbooks R15 to R27 (runbooks/SESSION-2.md): analytics, offer and lead magnet, site live, lead capture, welcome sequence, webinar, pipeline stages, newsletter and social, course, first campaign and funnel optimization, routines, 90-day plan.
+- JOURNEY-MAP.md: every journey promise mapped to a session, runbook and bot.
+- skills: code-change, files-keeper, lead-magnet, analytics-digest, funnel-review, experiment-log, social-scheduler, course-builder, course-launch, session-2-start, and routines skills for each new bot. assistant-routines retired.
+
+## v0.2 (draft, not released)
+- team: eight bots. New Assistant (inbox, chats, calendar, meetings, WhatsApp; Zero Human core). Email renamed Campaigns.
+- setup: starts with email and calendar (R01); 15 runbooks R00 to R14; bots arrive as template links, Factory builds as fallback.
+- all bots: instructions in the standard section order with a Template manifest; template-self-check; routines as <bot>-routines skills, shipped paused.
+- skills: team-rules (was aos-rules), owner-card, tasks, daily-check, inbox-triage, voice-cards, calendar-week, meeting-setup, whatsapp-wacli, snapshot-and-save, routine-ledger; SOURCES.md for every skill.
+
+## v0.1 (draft, not released)
+- setup: one-prompt setup; 14 runbooks in runbooks/, task list and handoffs in handoffs/.
+- all: keys live in the Grok Bot Vault; custom connections and bots creating bots confirmed by Austin.
+- campaigns: Campaigns bot (was Email) holds a full-access Resend key (broadcasts need it); approvals unchanged.
+- all: first draft for testing in a test Grok Bot account.

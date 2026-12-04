@@ -1,0 +1,14 @@
+# Pipeline skills
+
+Install each from `skills/<name>/SKILL.md` in the AOS pack as a real skill file, word for word. Never as a link.
+
+- team-rules
+- owner-card
+- crm-contract
+- lead-spotter
+- pipeline-mover
+- contact-rememberer
+- win-back-helper
+- greeter
+- pipeline-routines
+- template-self-check
