@@ -1,13 +1,43 @@
 ---
 name: dashboard
-description: Keep the owner's setup dashboard: numbered steps, status, what needs them, things to copy. Use at setup start, after every step, and on status.
+description: Keep the owner's pre-built AOS dashboard filled in and show it. Use at the start of setup, after every step or sub-step, after any win, and when the owner says status or dashboard.
 ---
 
 # Dashboard
 
-1. Fetch `dashboard/DASHBOARD.html` from the AOS pack. It holds one STATE block in JSON.
-2. Fill STATE from the task list (`handoffs/TASKS.md` format): owner name, business, part, and for each step: id, title, status (todo, doing, waiting, blocked, done), what needs the owner (one line), and copy items (text the owner may need to paste).
-3. Show it as a Grok artifact (interactive page) after every step, and when the owner says "status" or "dashboard". Keep the same page; update it, don't start a new one.
-4. If artifacts are not available or the page breaks, keep the same content as a Google Doc "My AOS dashboard" in the owner's Drive folder (after A5) and give the link.
-5. Waiting or blocked steps always show who it waits on and the one line to post in the AOS WhatsApp group.
-6. Never put keys, passwords or private message text on the dashboard.
+The page is pre-built in the AOS brand: `dashboard/DASHBOARD.html` in the AOS pack. You fill in data; you never design. Read `dashboard/DESIGN.md` once.
+
+## Setup (step A1f)
+1. Fetch `dashboard/DASHBOARD.html` word for word.
+2. Replace the whole JSON in the STATE block with this owner's data (schema below). Start with: owner from the ABOUT ME block, part "A", every step from `handoffs/TASKS.md` as "todo" (A1 "doing"), the team from `bots/TEAM.md` Part A rows as "planned" (AOS Lead "ready"), empty connections, wins, activity, numbers null.
+3. Show it as an interactive artifact (HTML). Save the filled file as `dashboard.html` in your memory files, and from A5 in the "[BUSINESS] AOS" Drive folder, so it survives a workspace wipe.
+
+## Every update
+- Change only the STATE JSON. Keep every other character of the file identical, then show the page again. Never start a new design, add sections, change colours or fonts, or summarise the page in a table instead.
+- Update after each sub-step: `now`, the step and sub-step statuses, `updated`, one `activity` line.
+- When a bot is built and passes team-audit: set it "ready" with `skills` [found, expected] and `routines` [total, switched on].
+- When a connection is tested: add or update it with status "pass", "fail" or "todo".
+- When a step delivers something the owner can see: add one `wins` line in plain words, and fill `numbers` (inbox parts in A3, calendar parts in A4, files parts in A5, tasks in A7).
+- `copy`: the line to post if stuck, or any text the owner must paste somewhere. Never keys, passwords or private message text.
+- If artifacts fail to show, give the same content as a Google Doc "My AOS dashboard" in the Drive folder and say so once.
+
+## STATE schema
+```
+version: 1
+owner: {name, business, website}
+updated: "YYYY-MM-DDTHH:MM" (owner's time zone)
+part: "A" or "B"
+talkStyle: "short" | "context" | "full"
+now: {step, title, needsYou, why, example}        one action only
+steps: [{id, part, title, status, minutes, optional?, note?, win?, sub?: [{id, title, status}]}]
+  status: done | doing | waiting | blocked | todo | later   (waiting and blocked: put who or why in note)
+team: [{name, role, part, status: ready|planned|optional, skills?: [found, expected], routines?: [total, on]}]
+connections: [{alias, service, bot, status: pass|fail|todo}]
+numbers: {inbox?: {label, parts: [{k, v}]}, calendar?: {label, parts}, files?: {label, parts}, tasks?: {added, done}}
+  parts: at most 4, biggest meaning first; counts only, never names
+wins: [{step, text}]
+activity: [{t: "HH:MM", text}]   keep the last 20
+copy: [{label, text}]
+say: ["continue", "status", "pause", "more detail", "shorter", "I'm stuck"]
+```
+In Part B, add steps B1 to B13 (and B14 to B26 later) with part "B", and the Part B bots to `team` as they are built.

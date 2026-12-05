@@ -3,6 +3,7 @@
 One line per change: `bot or skill: what changed`. The Factory reads this each Monday.
 
 ## v0.4 (draft, not released)
+- dashboard: pre-built interactive dashboard in AOS design tokens (progress ring, status bar, KPI tiles, expandable steps with filters, inbox/calendar/Drive charts with hover and table view, team audit meters, wins, activity, copy). AOS Lead fills only the STATE JSON; design rules in dashboard/DESIGN.md.
 - setup: two parts in one prompt. Part A (A1 to A8): AOS Lead, Factory, Communications, Calendar, Files, optional Concierge; quick wins (inboxes, calendar, Drive tidy, WhatsApp drafts, voice notes to tasks); ends with a checkpoint. Part B (B1 to B26, was R02 to R27): connect AOS, then grow. Old runbooks kept in runbooks/_retired.
 - setup: the Factory builds every bot; template links optional, never waited on. The owner never chooses skills.
 - skills: plain-talk (why, what, how, example; talk-style preference; step numbers), get-to-know-you (reads the owner's website), dashboard, team-audit, inbox-cleanup, drive-backup, voice-to-tasks, errands, concierge-routines, part-b-start (replaces session-2-start).
