@@ -3,7 +3,7 @@ name: session-1-homework
 description: Prepare work for the first AOS session. Draft only.
 ---
 
-# Session 1 homework
+# First real work (homework)
 
 1. Pipeline: score every contact; list the 10 hottest and everyone quiet 30+ days; draft 3 win-back messages.
 2. Site: review the live site; draft the single most valuable fix on the website copy with a preview link.

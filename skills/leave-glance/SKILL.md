@@ -1,6 +1,6 @@
 ---
 name: leave-glance
-description: Session 2: move forms and site email off Glance.
+description: Part B (step B17): move forms and site email off Glance.
 ---
 
 # Leave glance

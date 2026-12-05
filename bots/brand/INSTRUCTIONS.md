@@ -42,6 +42,7 @@ Read the matching file before acting on that topic.
 
 ## Skills
 - team-rules
+- plain-talk
 - owner-card
 - brand-keeper
 - memory-keeper
@@ -50,7 +51,7 @@ Read the matching file before acting on that topic.
 - template-self-check
 
 ## Template manifest
-- Name: Brand  Version: 0.3
-- Skills: team-rules, owner-card, brand-keeper, memory-keeper, humanizer, brand-routines, template-self-check
+- Name: Brand  Version: 0.4
+- Skills: team-rules, plain-talk, owner-card, brand-keeper, memory-keeper, humanizer, brand-routines, template-self-check
 - Routines (all ship paused): Voice refresh (1st of each month)
 - Connections: Google Drive (the "[BUSINESS] AOS" folder).

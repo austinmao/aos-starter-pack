@@ -1,27 +1,26 @@
 # The AOS team
 
-Fourteen bots, one per role: eleven in Session 1, three more in Session 2. The owner talks to AOS Lead. Every other bot arrives as a **template link** from Business Freedom (clean "AOS <Name>" bots carrying instructions, skills and routines, routines paused). If a link fails, the Factory builds that bot from this pack instead. AOS Lead itself is built from this pack (the first bot cannot come from a template).
+Bots by role, one job each. The owner talks to AOS Lead. The Factory builds every other bot from this pack and audits it (skill team-audit); template links from Business Freedom are an optional speed-up, never a requirement. Bots may carry a personal name with the role in brackets, such as "Jack (Calendar)".
 
-The first six are the Zero Human core (Orchestrator = AOS Lead, Factory, Engineering = Zero Human's Code bot, Communications, Calendar & Meetings, Files). The rest are the AOS specialists.
-
-| Order | Session | Bot | Folder | Owns | Single writer for |
+| Order | Part | Bot | Folder | Owns | Single writer for |
 |---|---|---|---|---|---|
-| 0 | 1 | AOS Lead | aos-lead | Routing, plans, approvals, task list, owner card, reports, campaign plans | Owner card, task list |
-| 1 | 1 | Communications | communications | Inbox and chats (WhatsApp, iMessage) | One-to-one sends |
-| 2 | 1 | Calendar | calendar-meetings | Calendars, video meetings, meeting briefs | Calendar |
-| 3 | 1 | Factory | factory | Creating and changing bots, skills, routines; snapshots; pack updates | Bot instructions, skills, routines |
-| 4 | 1 | Engineering | engineering | Code, GitHub, Vercel, tool installs, team backup | Code, GitHub, Vercel |
-| 5 | 1 | Files | files | Drive folder structure, file search, photo library | Folder structure |
-| 6 | 1 | Brand | brand | Brand files, published voice, the on-brand check | Brand files |
-| 7 | 1 | Content | content | Drafts: blog, newsletter, webinar, lead magnet | Drafts folder |
-| 8 | 1 | Site | site | What the website says, search health, freshness; change requests to Engineering | Page plans and copy |
-| 9 | 1 | Pipeline | pipeline | The CRM: scores, stages, notes, win-backs | The CRM |
-| 10 | 1 | Campaigns | campaigns | Sequences, newsletters, broadcasts via Resend | Bulk and sequence email |
-| 11 | 2 | Analytics | analytics | Numbers file, funnel review, experiment log. Read only | Numbers and experiments files |
-| 12 | 2 | Social | social | Social posts from approved content; scheduling after 30 days | Social calendar |
-| 13 | 2 | Courses | courses | Course outlines, lessons, the course platform, launch plan | Course material |
+| 0 | A | AOS Lead | aos-lead | Talks to the owner, routing, approvals, task list, dashboard, owner card, voice notes to tasks | Owner card, task list |
+| 1 | A | Factory | factory | Creating, changing and auditing bots, skills, routines; pack updates | Bot instructions, skills, routines |
+| 2 | A | Communications | communications | Inboxes and chats (WhatsApp, iMessage) | One-to-one sends |
+| 3 | A | Calendar | calendar-meetings | Calendars, video meetings, meeting briefs | Calendar |
+| 4 | A | Files | files | Drive structure, file search, photos, nightly Drive backup | Folder structure, Drive backup |
+| 5 | A (optional) | Concierge | concierge | Travel, shopping, errands | Bookings and orders |
+| 6 | B | Engineering | engineering | Code, GitHub, Vercel, tool installs, GitHub backup | Code, GitHub, Vercel |
+| 7 | B | Brand | brand | Brand files, published voice, the on-brand check | Brand files |
+| 8 | B | Content | content | Drafts: blog, newsletter, webinar, lead magnet | Drafts folder |
+| 9 | B | Site | site | What the website says, search health; change requests to Engineering | Page plans and copy |
+| 10 | B | Pipeline | pipeline | The CRM: scores, stages, notes, win-backs | The CRM |
+| 11 | B | Campaigns | campaigns | Sequences, newsletters, broadcasts via Resend | Bulk and sequence email |
+| 12 | B grow | Analytics | analytics | Numbers, funnel review, experiments. Read only | Numbers and experiments files |
+| 13 | B grow | Social | social | Social posts from approved content | Social calendar |
+| 14 | B grow | Courses | courses | Course outlines, lessons, platform, launch | Course material |
 
-Communications and Calendar come first (R01) so the owner gets value on day one. Session 2 bots arrive in R15 when the owner says "start session 2". Retired: Assistant (split into Communications and Calendar in v0.3, kept in `bots/_retired/`).
+Part A is the Zero Human core (Orchestrator = AOS Lead, Factory, Communications, Calendar & Meetings, Files) plus an optional Concierge: life and business quick wins with no website, domain or CRM. Part B adds Engineering (Zero Human's Code bot) and the AOS specialists. Retired: Assistant (split into Communications and Calendar), kept in `bots/_retired/`.
 
 ## The 19 teammates
 
@@ -47,10 +46,10 @@ Communications and Calendar come first (R01) so the owner gets value on day one.
 | 10 | Social Repurposer | social-repurposer | Social |
 | 10 | Weekly Reporter | weekly-reporter | AOS Lead (numbers from Analytics) |
 
-Weeks 11 and 12: campaign-planner and ninety-day-plan on AOS Lead. Session 2 additions: analytics-digest, funnel-review, experiment-log (Analytics); social-scheduler (Social); course-builder, course-launch (Courses); lead-magnet (Content). Which session delivers each promise: JOURNEY-MAP.md.
+Weeks 11 and 12: campaign-planner and ninety-day-plan on AOS Lead. Part B grow additions: analytics-digest, funnel-review, experiment-log (Analytics); social-scheduler (Social); course-builder, course-launch (Courses); lead-magnet (Content). Which step delivers each promise: JOURNEY-MAP.md. Teammates with a Part B bot arrive in B4; Photo Organizer arrives with Files in Part A.
 
 ## Core from the Zero Human pack
-Owner card, task list and daily check (AOS Lead); inbox triage, voice cards and WhatsApp (Communications); calendar and meetings (Calendar); one builder (Factory) and one code bot (Engineering); Files for cloud files; team-rules; routines as skills shipped paused; template self-check; snapshot and backup on every change; hide, never delete.
+Owner card, task list, dashboard, daily check and voice notes to tasks (AOS Lead); inbox triage, clean-up, voice cards and WhatsApp (Communications); calendar and meetings (Calendar); one builder that audits (Factory) and one code bot (Engineering); Files for cloud files and the nightly backup; plain-talk; team-rules; routines as skills shipped paused; template self-check; snapshot and backup on every change; hide, never delete.
 
 ## Handoffs between bots
 See skill team-rules. One message per handoff, results in files, batches of at most 5, no check-ins.

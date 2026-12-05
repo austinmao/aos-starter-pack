@@ -3,13 +3,17 @@
 Install each from `skills/<name>/SKILL.md` in the AOS pack as a real skill file, word for word. Never as a link.
 
 - team-rules
+- plain-talk
+- get-to-know-you
+- dashboard
 - owner-card
 - tasks
 - daily-check
+- voice-to-tasks
 - weekly-reporter
 - campaign-planner
 - ninety-day-plan
 - session-1-homework
-- session-2-start
+- part-b-start
 - aos-lead-routines
 - template-self-check

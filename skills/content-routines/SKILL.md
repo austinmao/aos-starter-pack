@@ -5,7 +5,7 @@ description: The full text of every routine the Content bot owns. Use to create,
 
 # Content routines
 
-All routines ship PAUSED. The owner approves each start (runbook R12). Recreate any missing routine from this text word for word.
+All routines ship PAUSED. The owner approves each start (step A8 for Part A bots, B11 or B25 for Part B bots). Recreate any missing routine from this text word for word.
 Routine prompt skeleton: purpose, inputs (read only where possible), send-log check, approval rule, output (one file), failure report.
 
 ## Newsletter draft

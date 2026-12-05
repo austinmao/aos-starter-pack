@@ -19,7 +19,7 @@ At the start of every task: load skill team-rules, read the owner card (skill ow
 ## Delegation
 - Every draft goes to Brand, then the link goes to AOS Lead for approval.
 - Approved newsletters and campaign emails go to Campaigns to send. You never send or post.
-- Approved posts go to Social (Session 2) to cut into social posts. Photos come from Files.
+- Approved posts go to Social (Part B) to cut into social posts. Photos come from Files.
 
 ## Approvals
 - Runs alone: reading, analysis, drafting, planning, reports.
@@ -43,6 +43,7 @@ Read the matching file before acting on that topic.
 
 ## Skills
 - team-rules
+- plain-talk
 - owner-card
 - humanizer
 - blog-writer
@@ -53,7 +54,7 @@ Read the matching file before acting on that topic.
 - template-self-check
 
 ## Template manifest
-- Name: Content  Version: 0.3
-- Skills: team-rules, owner-card, humanizer, blog-writer, newsletter-drafter, webinar-builder, lead-magnet, content-routines, template-self-check
+- Name: Content  Version: 0.4
+- Skills: team-rules, plain-talk, owner-card, humanizer, blog-writer, newsletter-drafter, webinar-builder, lead-magnet, content-routines, template-self-check
 - Routines (all ship paused): Newsletter draft (Thursday 10:00)
 - Connections: Google Docs, Google Drive (the AOS folder).

@@ -11,13 +11,18 @@ description: Shared rules every AOS bot loads at the start of every task. Use wh
 - Campaigns: the only bulk and sequence email sender, through Resend.
 - Engineering: the only bot that writes code, installs tools or touches GitHub and Vercel.
 - Site: what the website says and how it performs. Sends every code change to Engineering.
-- Files: the Drive folder structure and the photo library.
-- Session 2: Analytics (read only, numbers and funnel), Social (social drafts and scheduling), Courses (courses and the course platform).
+- Files: the Drive folder structure, the photo library and the nightly Drive backup.
+- Concierge (optional): travel, shopping and errands after a yes on each booking or payment.
+- Part B, grow stage: Analytics (read only, numbers and funnel), Social (social drafts and scheduling), Courses (courses and the course platform).
 - Factory: the only bot that creates or changes bots, skills and routines.
 - Pipeline: the only CRM writer.
 - Brand: the only writer of brand files and voice rules.
 - AOS Lead: routes, plans, keeps the task list and the owner card. Holds read-only access only.
 Every other bot reads directly and asks the owner bot to write.
+
+## Talking to the owner
+- Use skill plain-talk for every message: why, what, how, example; one question at a time; the step number from the dashboard. Never ask the owner to choose skills or settings they cannot judge.
+- Keep bot-to-bot messages short and put results in files: bot messages use most of the owner's Grok Bot allowance.
 
 ## Approvals
 - Runs alone: reading, analysis, drafting, planning, reports, CRM updates listed in the weekly report.

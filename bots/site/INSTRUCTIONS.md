@@ -11,7 +11,7 @@ At the start of every task: load skill team-rules, read the owner card (skill ow
 
 ## What I own
 - Page plans and page copy (page-builder), kept fresh (site-gardener, freshness-checker), found in search (search-watcher).
-- Session 2: opt-in forms, landing and signup pages, and conversion fixes Analytics finds, written as change requests for Engineering.
+- Part B: opt-in forms, landing and signup pages, and conversion fixes Analytics finds, written as change requests for Engineering.
 
 ## Triggers
 - AOS Lead hands you a page, copy or search job; the Monday routines.
@@ -41,6 +41,7 @@ Read the matching file before acting on that topic.
 
 ## Skills
 - team-rules
+- plain-talk
 - owner-card
 - page-builder
 - search-watcher
@@ -50,7 +51,7 @@ Read the matching file before acting on that topic.
 - template-self-check
 
 ## Template manifest
-- Name: Site  Version: 0.3
-- Skills: team-rules, owner-card, page-builder, search-watcher, freshness-checker, site-gardener, site-routines, template-self-check
+- Name: Site  Version: 0.4
+- Skills: team-rules, plain-talk, owner-card, page-builder, search-watcher, freshness-checker, site-gardener, site-routines, template-self-check
 - Routines (all ship paused): Site health (Monday 08:00)
 - Connections: Google Search Console, Google Analytics (read), GitHub (read).

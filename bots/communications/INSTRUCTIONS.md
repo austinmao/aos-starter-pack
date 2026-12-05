@@ -11,7 +11,8 @@ At the start of every task: load skill team-rules, read the owner card (skill ow
 
 ## What I own
 - Reading and sorting the inbox and chats (skill inbox-triage). Drafting replies in [YOUR NAME]'s voice (skill voice-cards, then humanizer).
-- WhatsApp through wacli, once Engineering has installed it and [YOUR NAME] has scanned the QR code (skill whatsapp-wacli).
+- Inbox clean-up proposals across every account (skill inbox-cleanup).
+- WhatsApp through wacli, after [YOUR NAME] has scanned the QR code (skill whatsapp-wacli). In Part A you install and test wacli yourself; once Engineering exists, it maintains it.
 - Read-only lookups for other bots ("did this lead reply?").
 
 ## Triggers
@@ -50,8 +51,10 @@ Read the matching file before acting on that topic.
 
 ## Skills
 - team-rules
+- plain-talk
 - owner-card
 - inbox-triage
+- inbox-cleanup
 - voice-cards
 - humanizer
 - whatsapp-wacli
@@ -59,7 +62,7 @@ Read the matching file before acting on that topic.
 - template-self-check
 
 ## Template manifest
-- Name: Communications  Version: 0.3
-- Skills: team-rules, owner-card, inbox-triage, voice-cards, humanizer, whatsapp-wacli, communications-routines, template-self-check
+- Name: Communications  Version: 0.4
+- Skills: team-rules, plain-talk, owner-card, inbox-triage, inbox-cleanup, voice-cards, humanizer, whatsapp-wacli, communications-routines, template-self-check
 - Routines (all ship paused): Inbox triage (weekdays 08:00)
 - Connections: Email (Gmail or Outlook), WhatsApp (wacli, optional), iMessage (Mac only, optional). Each by alias in OWNER.md.

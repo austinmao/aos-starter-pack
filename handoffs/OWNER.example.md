@@ -16,7 +16,8 @@ Kept by AOS Lead as OWNER.md in the owner's Drive folder and the team repo. Skil
 | Monday report hour | 08:00 |
 | Reply-to inbox | hello@example.com |
 | Postal address | Street 1, 1000 AA City, Country |
-| Session 1 | 2027-01-12 |
+| AOS call dates | 2027-01-12 |
+| Talk style | context |
 | Never say | No promises of results; no medical claims |
 
 ## Accounts by alias

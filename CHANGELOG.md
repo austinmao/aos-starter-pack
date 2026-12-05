@@ -2,6 +2,14 @@
 
 One line per change: `bot or skill: what changed`. The Factory reads this each Monday.
 
+## v0.4 (draft, not released)
+- setup: two parts in one prompt. Part A (A1 to A8): AOS Lead, Factory, Communications, Calendar, Files, optional Concierge; quick wins (inboxes, calendar, Drive tidy, WhatsApp drafts, voice notes to tasks); ends with a checkpoint. Part B (B1 to B26, was R02 to R27): connect AOS, then grow. Old runbooks kept in runbooks/_retired.
+- setup: the Factory builds every bot; template links optional, never waited on. The owner never chooses skills.
+- skills: plain-talk (why, what, how, example; talk-style preference; step numbers), get-to-know-you (reads the owner's website), dashboard, team-audit, inbox-cleanup, drive-backup, voice-to-tasks, errands, concierge-routines, part-b-start (replaces session-2-start).
+- dashboard/DASHBOARD.html: progress dashboard shown as a Grok artifact, Google Doc fallback.
+- all bots: plain-talk; bots may have personal names with the role in brackets. Files runs a nightly Drive backup in Part A; GitHub backup moves to B10.
+- team: Concierge added (optional, Part A).
+
 ## v0.3 (draft, not released)
 - team: fourteen bots. Zero Human core added: Engineering (only code bot; Site now hands code to it), Files, and the Assistant split into Communications and Calendar (Assistant retired, kept in bots/_retired). Session 2 bots: Analytics, Social, Courses.
 - setup: two sessions. Session 2 runbooks R15 to R27 (runbooks/SESSION-2.md): analytics, offer and lead magnet, site live, lead capture, welcome sequence, webinar, pipeline stages, newsletter and social, course, first campaign and funnel optimization, routines, 90-day plan.

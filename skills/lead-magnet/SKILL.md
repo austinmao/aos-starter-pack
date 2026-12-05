@@ -1,6 +1,6 @@
 ---
 name: lead-magnet
-description: Plan and draft a lead magnet (guide, checklist, quiz, mini video) that matches the offer. Use in Session 2 runbook R17 and when the owner wants a new opt-in gift.
+description: Plan and draft a lead magnet (guide, checklist, quiz, mini video) that matches the offer. Use in step B16 and when the owner wants a new opt-in gift.
 ---
 
 # Lead magnet

@@ -43,6 +43,7 @@ Read the matching file before acting on that topic.
 
 ## Skills
 - team-rules
+- plain-talk
 - owner-card
 - crm-contract
 - lead-spotter
@@ -54,7 +55,7 @@ Read the matching file before acting on that topic.
 - template-self-check
 
 ## Template manifest
-- Name: Pipeline  Version: 0.3
-- Skills: team-rules, owner-card, crm-contract, lead-spotter, pipeline-mover, contact-rememberer, win-back-helper, greeter, pipeline-routines, template-self-check
+- Name: Pipeline  Version: 0.4
+- Skills: team-rules, plain-talk, owner-card, crm-contract, lead-spotter, pipeline-mover, contact-rememberer, win-back-helper, greeter, pipeline-routines, template-self-check
 - Routines (all ship paused): New and changed contacts (every 30 minutes, 07:00 to 21:00); Win-back list (1st of each month)
 - Connections: [CRM] (custom connection or official app; any token in the Vault).

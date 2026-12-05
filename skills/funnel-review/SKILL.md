@@ -1,6 +1,6 @@
 ---
 name: funnel-review
-description: Find where people drop off between visit and sale, and propose one fix. Use monthly, after a campaign, and in runbook R25.
+description: Find where people drop off between visit and sale, and propose one fix. Use monthly, after a campaign, and in step B24.
 ---
 
 # Funnel review

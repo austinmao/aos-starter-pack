@@ -1,4 +1,4 @@
-# Leaving Glance (Session 2)
+# Leaving Glance (step B17)
 
 The website copy still has two links to Glance: forms post to Glance's lead relay, and site emails go out from a Glance sending domain. Engineering fixes both on one branch.
 

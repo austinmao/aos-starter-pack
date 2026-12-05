@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>My AOS team</title>
+<!-- AOS Lead: replace only the JSON inside STATE, then show this page as an artifact. Keep everything else as is. -->
+<script id="STATE" type="application/json">
+{"owner":"[YOUR NAME]","business":"[BUSINESS]","updated":"2026-12-05 10:00","part":"A",
+ "now":"A3c","needsYou":"Open the Communications chat and connect your Gmail. Say done when it's connected.",
+ "steps":[
+  {"id":"A1","title":"Meet your chief of staff","status":"done"},
+  {"id":"A2","title":"Your bot builder","status":"done"},
+  {"id":"A3","title":"Your email","status":"doing","note":"2 of 3 inboxes connected"},
+  {"id":"A4","title":"Your calendar","status":"todo"},
+  {"id":"A5","title":"Your files and backup","status":"todo"},
+  {"id":"A6","title":"Your messages (optional)","status":"todo"},
+  {"id":"A7","title":"Voice notes to tasks","status":"todo"},
+  {"id":"A8","title":"Check, switch on, celebrate","status":"todo"}],
+ "team":[{"name":"AOS Lead","job":"Talks to you, plans, keeps this dashboard","ok":true},{"name":"Factory","job":"Builds and checks your bots","ok":true},{"name":"Communications","job":"Your inboxes and messages","ok":true}],
+ "wins":["Inbox sorted: 12 need a reply, 140 can be archived"],
+ "copy":[{"label":"If you're stuck, post this in the AOS WhatsApp group","text":"Stuck on step A3c: connecting Gmail."}],
+ "say":["continue","status","pause","more detail","shorter","I'm stuck"]}
+</script>
+<style>
+:root{--bg:#0A0908;--ink:#F5F0E8;--mut:#B9B1A4;--line:#2A2622;--card:#14120F;--amber:#F5B544;--ok:#7BC47F;--wait:#E0A050;--bad:#E07060}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif}
+.w{max-width:880px;margin:0 auto;padding:24px 18px 48px}h1{font:500 30px/1.15 Georgia,serif;margin:0 0 4px}.sub{color:var(--mut);font-size:14px}
+.bar{height:8px;background:var(--line);border-radius:4px;margin:18px 0 6px;overflow:hidden}.bar i{display:block;height:100%;background:var(--amber)}
+.now{border:1px solid var(--amber);background:rgba(245,181,68,.08);border-radius:12px;padding:16px;margin:18px 0}.now b{color:var(--amber)}
+h2{font:500 20px Georgia,serif;margin:28px 0 10px}ol{list-style:none;padding:0;margin:0}
+li.s{display:flex;gap:12px;align-items:flex-start;padding:10px 12px;border:1px solid var(--line);border-radius:10px;margin:6px 0;background:var(--card)}
+.id{font:600 13px ui-monospace,monospace;color:var(--amber);min-width:34px}.st{margin-left:auto;font-size:12px;padding:2px 8px;border-radius:99px;border:1px solid var(--line);white-space:nowrap}
+.done{color:var(--ok)}.doing{color:var(--amber)}.waiting{color:var(--wait)}.blocked{color:var(--bad)}.todo{color:var(--mut)}
+.note{display:block;color:var(--mut);font-size:13px}.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:8px}
+.card{border:1px solid var(--line);border-radius:10px;padding:10px 12px;background:var(--card)}.card small{display:block;color:var(--mut)}
+pre{white-space:pre-wrap;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:10px;margin:6px 0 0}button{font:600 13px system-ui;background:var(--amber);color:#0A0908;border:0;border-radius:6px;padding:6px 10px;cursor:pointer;float:right}
+code{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:2px 7px;margin:0 4px 4px 0;display:inline-block}
+</style></head><body><div class="w" id="app"></div>
+<script>
+const S=JSON.parse(document.getElementById('STATE').textContent);const e=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const done=S.steps.filter(x=>x.status==='done').length,pct=Math.round(100*done/Math.max(1,S.steps.length));
+document.getElementById('app').innerHTML=`<h1>${e(S.business)}: your AOS team</h1><div class="sub">For ${e(S.owner)} · Part ${e(S.part)} · updated ${e(S.updated)}</div>
+<div class="bar"><i style="width:${pct}%"></i></div><div class="sub">${done} of ${S.steps.length} steps done</div>
+<div class="now"><b>Step ${e(S.now)}. What I need from you:</b><br>${e(S.needsYou)}</div>
+<h2>Steps</h2><ol>${S.steps.map(x=>`<li class="s"><span class="id">${e(x.id)}</span><span>${e(x.title)}${x.note?`<span class="note">${e(x.note)}</span>`:''}</span><span class="st ${e(x.status)}">${e(x.status)}</span></li>`).join('')}</ol>
+<h2>Your team</h2><div class="grid">${S.team.map(t=>`<div class="card"><b>${e(t.name)}</b> ${t.ok?'<span class="done">✓</span>':'<span class="waiting">…</span>'}<small>${e(t.job)}</small></div>`).join('')}</div>
+${S.wins.length?`<h2>Wins so far</h2><ol>${S.wins.map(w=>`<li class="s">${e(w)}</li>`).join('')}</ol>`:''}
+${S.copy.length?`<h2>To copy</h2>${S.copy.map((c,i)=>`<div class="card" style="margin:6px 0"><button data-i="${i}">Copy</button><b>${e(c.label)}</b><pre>${e(c.text)}</pre></div>`).join('')}`:''}
+<h2>Words I listen for</h2><div>${S.say.map(w=>`<code>${e(w)}</code>`).join('')}</div>`;
+document.querySelectorAll('button[data-i]').forEach(b=>b.onclick=()=>{navigator.clipboard&&navigator.clipboard.writeText(S.copy[b.dataset.i].text).then(()=>{b.textContent='Copied'})});
+</script></body></html>

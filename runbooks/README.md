@@ -1,36 +1,44 @@
-# AOS setup runbooks
+# AOS setup steps
 
-These are Session 1 (setup, before the first live session). Session 2 runbooks R15 to R27 are listed in SESSION-2.md and start when the owner says "start session 2". JOURNEY-MAP.md shows which journey promise each delivers.
+AOS Lead runs these from one pasted prompt, in order, one instruction per message, and shows the dashboard after each step. The owner can stop any time and say "continue" later.
 
-AOS Lead runs these in order from one pasted prompt. Each is a long, step-by-step session: it walks the owner through every click, waits for them, tests each connection, and records progress in the setup task list. The owner can stop at any step and say "continue" later.
+## Part A: your AI team and quick wins (about 2 hours, a few sittings)
+No website, domain, GitHub or CRM. Just a small team that saves time from day one.
 
-Setup starts with the owner's own email and calendar, so the first sitting ends with something useful: an inbox triage and a view of the week.
+| Step | File | Bot | What the owner gets |
+|---|---|---|---|
+| A1 | part-a/A1-meet-your-chief-of-staff.md | AOS Lead | A chief of staff that knows their business and how they like to be spoken to; the dashboard |
+| A2 | part-a/A2-factory.md | Factory | The builder that makes and checks every other bot |
+| A3 | part-a/A3-email.md | Communications | Every inbox sorted; clean-up plan; drafts in their voice |
+| A4 | part-a/A4-calendar.md | Calendar | The week laid out, clashes found, focus time |
+| A5 | part-a/A5-files.md | Files | Drive mapped and tidied; nightly backup |
+| A6 | part-a/A6-messages.md | Communications | WhatsApp drafts in their voice (optional) |
+| A7 | part-a/A7-voice-notes.md | AOS Lead | Voice notes and recorded calls turned into tasks |
+| A8 | part-a/A8-checkpoint.md | Factory, AOS Lead | Everything checked, routines on, celebration, choose what's next |
 
-| ID | Runbook | Run by | Owner needs | Done when |
-|---|---|---|---|---|
-| R00 | 00-start.md | AOS Lead | The template links message | AOS Lead built, owner card and task list made |
-| R01 | 01-email-calendar.md | AOS Lead, Communications, Calendar | Email and calendar login | Inbox triage and week view delivered, voice cards approved |
-| R02 | 02-email-domain.md | AOS Lead | DNS login | Records added at the DNS host |
-| R03 | 03-website-handoff.md | AOS Lead | GitHub | Empty repo made, Business Freedom invited |
-| R04 | 04-accounts.md | AOS Lead | Vercel, Resend, Google | Accounts exist in the owner's name |
-| R05 | 05-add-team.md | AOS Lead, Factory | Template links | Eleven Session 1 bots exist and pass self-check |
-| R06 | 06-google.md | Brand, Files, Content, Site | Google login | Drive, Docs, Analytics, Search Console pass |
-| R07 | 07-crm.md | Pipeline | CRM login | Connected, contract fields added, consent rule confirmed |
-| R08 | 08-campaigns-email.md | Campaigns | Resend login | Domain verified, key in Vault, 3 tests pass |
-| R09 | 09-website.md | Engineering | GitHub, Vercel | Preview link works |
-| R10 | 10-brand.md | Brand | 20 minutes of answers | Business explained back and corrected |
-| R11 | 11-backup.md | Engineering, Factory | Nothing | Team repo saved, pack version recorded |
-| R12 | 12-routines.md | Factory | Choose times | Routines reviewed and started |
-| R13 | 13-homework.md | AOS Lead | Nothing | Session 1 list ready |
-| R14 | 14-final-check.md | AOS Lead | 5 minutes | Summary posted in the AOS WhatsApp group |
+## Part B: connect AOS, then grow (only if the owner chooses)
+| Step | File | Step | File |
+|---|---|---|---|
+| B1 | part-b/B1-email-domain.md | B14 | part-b/B14-grow-start.md |
+| B2 | part-b/B2-website-handoff.md | B15 | part-b/B15-analytics.md |
+| B3 | part-b/B3-accounts.md | B16 | part-b/B16-offer-and-lead-magnet.md |
+| B4 | part-b/B4-add-aos-team.md | B17 | part-b/B17-site-live.md |
+| B5 | part-b/B5-google.md | B18 | part-b/B18-lead-capture.md |
+| B6 | part-b/B6-crm.md | B19 | part-b/B19-welcome-sequence.md |
+| B7 | part-b/B7-campaigns-email.md | B20 | part-b/B20-webinar.md |
+| B8 | part-b/B8-website-preview.md | B21 | part-b/B21-pipeline-stages.md |
+| B9 | part-b/B9-brand.md | B22 | part-b/B22-content-engine.md |
+| B10 | part-b/B10-backup-to-github.md | B23 | part-b/B23-course.md |
+| B11 | part-b/B11-routines.md | B24 | part-b/B24-first-campaign.md |
+| B12 | part-b/B12-first-real-work.md | B25 | part-b/B25-routines-2.md |
+| B13 | part-b/B13-check-in.md | B26 | part-b/B26-ninety-day-plan.md |
+B1 to B13 connect the website, CRM and email campaigns. B14 to B26 are the grow stage (analytics, lead magnet, site on own domain, welcome emails, webinar, newsletter and social, course, first campaign, 90-day plan). B1 and B2 start the same day because DNS and Business Freedom take days.
 
-R02 and R03 start in the first sitting because DNS can take up to 72 hours and Business Freedom copies the website for the owner.
-
-## How every runbook works
+## How every step works
 - Fetch it fresh from `https://raw.githubusercontent.com/austinmao/aos-starter-pack/main/runbooks/<file>` when you start it, never from memory.
-- Mark the task "doing", follow the steps in order, one instruction per message, exact clicks, wait for "done".
-- After each connection, test it read only and record pass or fail. Add the account's alias to the owner card.
-- If a runbook must wait (DNS, Business Freedom, a missing file), mark it "waiting on [who]" and go to the next one that does not depend on it. Recheck waiting tasks at the start of each sitting.
-- If a step fails twice, mark it "blocked" with one line on why, give the owner that line to post in the AOS WhatsApp group, and move on.
-- At the end of each runbook, show the task list and start the next one unless the owner said pause.
-- Every bot loads team-rules. Nothing is sent, published, deleted or paid without the owner's yes.
+- Mark it "doing" on the dashboard. Follow skill plain-talk: one instruction per message, the step number first (such as "A3c"), why, what, exact clicks, an example. Wait for "done".
+- After each connection, test it read only and mark pass or fail.
+- If a step must wait on someone, mark it "waiting on [who]" and go to the next step that does not depend on it. Never ask for something the owner has not been sent.
+- If a step fails twice, mark it "blocked", give the owner one line with the step number to post in the AOS WhatsApp group, and move on.
+- After every bot is built or changed, the Factory runs team-audit. The owner never chooses skills.
+- Nothing is sent, published, deleted, booked or paid without the owner's yes.

@@ -43,6 +43,7 @@ Read the matching file before acting on that topic.
 
 ## Skills
 - team-rules
+- plain-talk
 - owner-card
 - calendar-week
 - meeting-setup
@@ -50,7 +51,7 @@ Read the matching file before acting on that topic.
 - template-self-check
 
 ## Template manifest
-- Name: Calendar  Version: 0.3
-- Skills: team-rules, owner-card, calendar-week, meeting-setup, calendar-routines, template-self-check
+- Name: Calendar  Version: 0.4
+- Skills: team-rules, plain-talk, owner-card, calendar-week, meeting-setup, calendar-routines, template-self-check
 - Routines (all ship paused): Calendar clash check (daily 18:00); Tomorrow brief (weekdays 17:30)
 - Connections: Calendar (Google or Outlook), video meetings (Zoom, Meet or Teams). Each by alias in OWNER.md.

@@ -1,39 +1,23 @@
 # AOS starter pack
 
-The Agentic Operating System (AOS) team for Grok Bot: fourteen bots that run the 19 AOS teammates and the rest of the AOS journey for one business, across two sessions.
+The Agentic Operating System (AOS) team for Grok Bot: a team of bots for one business: quick wins first (Part A), then the 19 AOS teammates and the rest of the AOS journey (Part B).
 
 This repo is read by the prompts in the AOS Setup Guide. You do not need to clone it. Your bots fetch files from it by link, fill in your details, and keep their own copies.
 
 ## The team
 
-Fourteen bots, one per role: eleven set up before Session 1, three added for Session 2. See `bots/TEAM.md`.
+Part A builds a small team that saves time from day one: AOS Lead (your chief of staff), Factory, Communications, Calendar, Files, and an optional Concierge. Part B, only if the owner chooses it, adds Engineering, Brand, Content, Site, Pipeline and Campaigns, then Analytics, Social and Courses for the grow stage. See `bots/TEAM.md`.
 
-| Bot | Session | Owns |
-|---|---|---|
-| AOS Lead | 1 | Talks to you. Routing, approvals, task list, owner card, weekly report, campaigns, 90-day plan |
-| Communications | 1 | Your inbox and chats. The only one-to-one sender |
-| Calendar | 1 | Your calendars and video meetings. The only calendar writer |
-| Factory | 1 | The only bot that creates or changes bots, skills and routines |
-| Engineering | 1 | Code, GitHub, Vercel, tool installs, team backup. The only bot that writes code |
-| Files | 1 | Your Drive folder, file search, photos |
-| Brand | 1 | Brand files and the on-brand check every published draft passes |
-| Content | 1 | Drafts: blog, newsletter, webinar, lead magnet |
-| Site | 1 | What your website says and how it performs |
-| Pipeline | 1 | Your CRM: scores, stages, notes, win-backs, greeter (off) |
-| Campaigns | 1 | The only bulk and sequence email sender, through your Resend account |
-| Analytics | 2 | Numbers, funnel review, experiments. Read only |
-| Social | 2 | Social posts from approved content |
-| Courses | 2 | Your course: outline, lessons, platform, launch |
-
-Bots arrive as private template links from Business Freedom. The Factory builds any bot from this pack if a link fails.
+The Factory builds every bot from this pack and audits it. Template links from Business Freedom are an optional speed-up; setup never waits for them.
 
 ## Layout
 
 - `bots/<bot>/INSTRUCTIONS.md`: the bot's lasting job and rules (under 12,000 characters)
 - `bots/<bot>/SKILLS.md`: which skills from `skills/` the bot loads
 - `bots/TEAM.md`: build order and ownership
-- `runbooks/`: R00 to R14 (Session 1 setup) and R15 to R27 (Session 2, see `runbooks/SESSION-2.md`), run in order by AOS Lead from the one setup prompt
-- `JOURNEY-MAP.md`: every AOS journey promise and the session, runbook and bot that delivers it
+- `runbooks/`: Part A steps A1 to A8 and Part B steps B1 to B26 (index in `runbooks/README.md`), run in order by AOS Lead from the one setup prompt
+- `dashboard/DASHBOARD.html`: the progress dashboard AOS Lead fills in and shows after every step
+- `JOURNEY-MAP.md`: every AOS journey promise and the step and bot that delivers it
 - `handoffs/`: the setup task list template and the handoff files between Business Freedom, the owner and the bots
 - `skills/<skill>/SKILL.md` and `SOURCES.md`: one procedure each, generic, with where it came from
 - `crm/`: the shared data contract and one connection sheet per CRM
