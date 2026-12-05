@@ -9,4 +9,10 @@ Install each from `skills/<name>/SKILL.md` in the AOS pack as a real skill file,
 - team-backup
 - leave-glance
 - engineering-routines
+- diagnosing-bugs
+- code-review
+- tdd
+- prototype
+- research
+- wacli
 - template-self-check

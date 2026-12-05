@@ -49,10 +49,11 @@ Read the matching file before acting on that topic.
 - photo-organizer
 - drive-backup
 - files-routines
+- sensitive-personal-data
 - template-self-check
 
 ## Template manifest
-- Name: Files  Version: 0.4
-- Skills: team-rules, plain-talk, owner-card, files-keeper, photo-organizer, drive-backup, files-routines, template-self-check
+- Name: Files  Version: 0.5
+- Skills: team-rules, plain-talk, owner-card, files-keeper, photo-organizer, drive-backup, files-routines, sensitive-personal-data, template-self-check
 - Routines (all ship paused): Nightly backup (daily 23:00); Inbox folder tidy proposal (Friday 15:00)
 - Connections: Google Drive (or Dropbox), by alias in OWNER.md.

@@ -7,4 +7,5 @@ Install each from `skills/<name>/SKILL.md` in the AOS pack as a real skill file,
 - owner-card
 - errands
 - concierge-routines
+- sensitive-personal-data
 - template-self-check

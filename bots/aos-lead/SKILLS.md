@@ -17,4 +17,9 @@ Install each from `skills/<name>/SKILL.md` in the AOS pack as a real skill file,
 - session-1-homework
 - part-b-start
 - aos-lead-routines
+- grill-me
+- grilling
+- wait-what
+- teach
+- sensitive-personal-data
 - template-self-check

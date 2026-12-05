@@ -9,4 +9,7 @@ Install each from `skills/<name>/SKILL.md` in the AOS pack as a real skill file,
 - memory-keeper
 - humanizer
 - brand-routines
+- product-marketing
+- customer-research
+- marketing-psychology
 - template-self-check

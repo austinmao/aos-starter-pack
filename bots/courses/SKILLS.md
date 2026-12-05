@@ -9,4 +9,7 @@ Install each from `skills/<name>/SKILL.md` in the AOS pack as a real skill file,
 - course-builder
 - course-launch
 - courses-routines
+- offers
+- launch
+- lead-magnets
 - template-self-check

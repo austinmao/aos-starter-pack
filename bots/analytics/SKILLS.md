@@ -9,4 +9,7 @@ Install each from `skills/<name>/SKILL.md` in the AOS pack as a real skill file,
 - funnel-review
 - experiment-log
 - analytics-routines
+- analytics
+- ab-testing
+- attribution
 - template-self-check

@@ -58,10 +58,17 @@ Read the matching file before acting on that topic.
 - routine-ledger
 - pack-updates
 - factory-routines
+- grill-me
+- grilling
+- handoff
+- find-skills
+- skill-creator
+- routine-healthcheck
+- transcript-healthcheck
 - template-self-check
 
 ## Template manifest
-- Name: Factory  Version: 0.4
-- Skills: team-rules, plain-talk, owner-card, team-audit, snapshot-and-save, routine-ledger, pack-updates, factory-routines, template-self-check
+- Name: Factory  Version: 0.5
+- Skills: team-rules, plain-talk, owner-card, team-audit, snapshot-and-save, routine-ledger, pack-updates, factory-routines, grill-me, grilling, handoff, find-skills, skill-creator, routine-healthcheck, transcript-healthcheck, template-self-check
 - Routines (all ship paused): Pack update check (Monday, before the report); Self-check sweep (1st of each month)
 - Connections: None. Uses Grok Bot's own bot tools.

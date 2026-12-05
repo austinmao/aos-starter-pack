@@ -10,4 +10,12 @@ Install each from `skills/<name>/SKILL.md` in the AOS pack as a real skill file,
 - freshness-checker
 - site-gardener
 - site-routines
+- humanizer
+- copywriting
+- cro
+- seo-audit
+- ai-seo
+- site-architecture
+- schema
+- popups
 - template-self-check

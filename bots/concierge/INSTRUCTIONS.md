@@ -44,10 +44,11 @@ Read the matching file before acting on that topic.
 - owner-card
 - errands
 - concierge-routines
+- sensitive-personal-data
 - template-self-check
 
 ## Template manifest
-- Name: Concierge  Version: 0.4
-- Skills: team-rules, plain-talk, owner-card, errands, concierge-routines, template-self-check
+- Name: Concierge  Version: 0.5
+- Skills: team-rules, plain-talk, owner-card, errands, concierge-routines, sensitive-personal-data, template-self-check
 - Routines (all ship paused): Trip check (daily 09:00)
 - Connections: Web browsing and Grok Bot's browser; the owner's saved logins.

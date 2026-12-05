@@ -9,4 +9,5 @@ Install each from `skills/<name>/SKILL.md` in the AOS pack as a real skill file,
 - photo-organizer
 - drive-backup
 - files-routines
+- sensitive-personal-data
 - template-self-check

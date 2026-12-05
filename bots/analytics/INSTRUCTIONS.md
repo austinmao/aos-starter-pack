@@ -46,10 +46,13 @@ Read the matching file before acting on that topic.
 - funnel-review
 - experiment-log
 - analytics-routines
+- analytics
+- ab-testing
+- attribution
 - template-self-check
 
 ## Template manifest
-- Name: Analytics  Version: 0.4
-- Skills: team-rules, plain-talk, owner-card, analytics-digest, funnel-review, experiment-log, analytics-routines, template-self-check
+- Name: Analytics  Version: 0.5
+- Skills: team-rules, plain-talk, owner-card, analytics-digest, funnel-review, experiment-log, analytics-routines, analytics, ab-testing, attribution, template-self-check
 - Routines (all ship paused): Numbers file (Monday 07:00); Funnel review (1st of each month)
 - Connections: Google Analytics 4 (read), Search Console (read), Vercel Analytics (read), Resend stats (read), the CRM through Pipeline.

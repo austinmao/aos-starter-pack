@@ -11,4 +11,11 @@ Install each from `skills/<name>/SKILL.md` in the AOS pack as a real skill file,
 - webinar-builder
 - lead-magnet
 - content-routines
+- ghostwriter
+- copywriting
+- copy-editing
+- lead-magnets
+- emails
+- content-strategy
+- offers
 - template-self-check

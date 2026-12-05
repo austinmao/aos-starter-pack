@@ -11,4 +11,8 @@ Install each from `skills/<name>/SKILL.md` in the AOS pack as a real skill file,
 - humanizer
 - whatsapp-wacli
 - communications-routines
+- ghostwriter
+- voice-learning
+- wacli
+- sensitive-personal-data
 - template-self-check

@@ -10,4 +10,11 @@ Install each from `skills/<name>/SKILL.md` in the AOS pack as a real skill file,
 - routine-ledger
 - pack-updates
 - factory-routines
+- grill-me
+- grilling
+- handoff
+- find-skills
+- skill-creator
+- routine-healthcheck
+- transcript-healthcheck
 - template-self-check

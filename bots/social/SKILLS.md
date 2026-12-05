@@ -9,4 +9,8 @@ Install each from `skills/<name>/SKILL.md` in the AOS pack as a real skill file,
 - social-repurposer
 - social-scheduler
 - social-routines
+- ghostwriter
+- social
+- community-marketing
+- influencer-marketing
 - template-self-check

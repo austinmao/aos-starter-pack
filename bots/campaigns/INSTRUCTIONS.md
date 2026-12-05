@@ -53,10 +53,16 @@ Read the matching file before acting on that topic.
 - follow-up-friend
 - second-chance-sender
 - campaigns-routines
+- humanizer
+- emails
+- launch
+- events
+- marketing-ideas
+- offers
 - template-self-check
 
 ## Template manifest
-- Name: Campaigns  Version: 0.4
-- Skills: team-rules, plain-talk, owner-card, resend-send, follow-up-friend, second-chance-sender, campaigns-routines, template-self-check
+- Name: Campaigns  Version: 0.5
+- Skills: team-rules, plain-talk, owner-card, resend-send, follow-up-friend, second-chance-sender, campaigns-routines, humanizer, emails, launch, events, marketing-ideas, offers, template-self-check
 - Routines (all ship paused): Sequence sends (daily 09:00); Suppression sync (daily 21:00)
 - Connections: Resend (full-access key in the Vault, named "AOS Campaigns bot").

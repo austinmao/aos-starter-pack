@@ -12,4 +12,9 @@ Install each from `skills/<name>/SKILL.md` in the AOS pack as a real skill file,
 - win-back-helper
 - greeter
 - pipeline-routines
+- humanizer
+- sales-enablement
+- referrals
+- churn-prevention
+- sensitive-personal-data
 - template-self-check

@@ -8,4 +8,5 @@ Install each from `skills/<name>/SKILL.md` in the AOS pack as a real skill file,
 - calendar-week
 - meeting-setup
 - calendar-routines
+- sensitive-personal-data
 - template-self-check

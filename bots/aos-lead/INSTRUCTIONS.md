@@ -88,10 +88,15 @@ Read the matching file before acting on that topic.
 - session-1-homework
 - part-b-start
 - aos-lead-routines
+- grill-me
+- grilling
+- wait-what
+- teach
+- sensitive-personal-data
 - template-self-check
 
 ## Template manifest
-- Name: AOS Lead  Version: 0.4
-- Skills: team-rules, plain-talk, get-to-know-you, did-you-know, dashboard, owner-card, tasks, daily-check, voice-to-tasks, weekly-reporter, campaign-planner, ninety-day-plan, session-1-homework, part-b-start, aos-lead-routines, template-self-check
+- Name: AOS Lead  Version: 0.5
+- Skills: team-rules, plain-talk, get-to-know-you, did-you-know, dashboard, owner-card, tasks, daily-check, voice-to-tasks, weekly-reporter, campaign-planner, ninety-day-plan, session-1-homework, part-b-start, aos-lead-routines, grill-me, grilling, wait-what, teach, sensitive-personal-data, template-self-check
 - Routines (all ship paused): Monday report (Monday, report hour); Morning brief (weekdays 07:30)
 - Connections: Read only: Google Analytics, Search Console, the CRM (through Pipeline). None writable.

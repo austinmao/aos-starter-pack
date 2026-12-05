@@ -20,6 +20,7 @@ The Factory builds every bot from this pack and audits it. Template links from B
 - `JOURNEY-MAP.md`: every AOS journey promise and the step and bot that delivers it
 - `handoffs/`: the setup task list template and the handoff files between Business Freedom, the owner and the bots
 - `skills/<skill>/SKILL.md` and `SOURCES.md`: one procedure each, generic, with where it came from
+- `skills/CATALOG.md`: which bot loads which skill, and the on-request shelf. `skills/SOURCES.md`: authors and licences of skills written by others
 - `crm/`: the shared data contract and one connection sheet per CRM
 - `email/resend.md`: sending domain, keys and consent
 - `dns/`: where to add records, per DNS host

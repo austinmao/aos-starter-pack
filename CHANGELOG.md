@@ -2,6 +2,12 @@
 
 One line per change: `bot or skill: what changed`. The Factory reads this each Monday.
 
+## v0.5 (draft, not released)
+- skills: 75 proven skills added from a working Grok Bot team, with credit in skills/SOURCES.md: Matt Pocock's grill-me, grilling, wait-what, teach, handoff and engineering skills (MIT); Corey Haines' marketing skills, latest versions (MIT); Anthropic's skill-creator (Apache-2.0); OpenClaw's wacli (MIT); ghostwriter (mblode, MIT) with voice-learning; a stronger humanizer (v4, MIT; the old AOS humanizer is kept in skills/_retired); sensitive-personal-data; find-skills (search only); routine-healthcheck and transcript-healthcheck.
+- bots: each bot's SKILLS.md now loads the matching new skills (for example grill-me on AOS Lead and Factory, ghostwriter and voice-learning on Communications, copywriting and lead-magnets on Content, seo-audit and cro on Site).
+- skills/CATALOG.md: which skills each bot loads, and the on-request shelf that Factory installs from when the owner asks for something new.
+- team-audit: checks skills against skills/CATALOG.md.
+
 ## v0.4 (draft, not released)
 - non-technical pass: plain-talk gets a message shape (result first, one ask, where to click in the sidebar, end-of-step offer) and a words-to-swap glossary; dashboard wording made plain; Part A steps invite several email, calendar and Drive accounts.
 - proactive: new skill did-you-know (ideas matched to what the bot sees; one per step, at most one a day, three on Mondays, ledger so declined ideas never return); AOS Lead standing instruction; daily-check ends with one idea; team-rules "Openings"; dashboard "Ideas for you".

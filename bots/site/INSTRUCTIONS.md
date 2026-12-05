@@ -48,10 +48,18 @@ Read the matching file before acting on that topic.
 - freshness-checker
 - site-gardener
 - site-routines
+- humanizer
+- copywriting
+- cro
+- seo-audit
+- ai-seo
+- site-architecture
+- schema
+- popups
 - template-self-check
 
 ## Template manifest
-- Name: Site  Version: 0.4
-- Skills: team-rules, plain-talk, owner-card, page-builder, search-watcher, freshness-checker, site-gardener, site-routines, template-self-check
+- Name: Site  Version: 0.5
+- Skills: team-rules, plain-talk, owner-card, page-builder, search-watcher, freshness-checker, site-gardener, site-routines, humanizer, copywriting, cro, seo-audit, ai-seo, site-architecture, schema, popups, template-self-check
 - Routines (all ship paused): Site health (Monday 08:00)
 - Connections: Google Search Console, Google Analytics (read), GitHub (read).

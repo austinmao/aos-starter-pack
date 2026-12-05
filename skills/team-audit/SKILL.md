@@ -13,3 +13,4 @@ For each bot (one at a time, batches of at most 5 per report):
 5. Report one table: bot, instructions OK, skills found/expected, routines, answer OK, fixed, still open. Update the dashboard.
 6. Anything you cannot fix: one plain line for the owner and the step number.
 Why: tenants' setups drifted apart before, so one person's bug was not another's. Every team must match the pack.
+Skill list to check against: skills/CATALOG.md in the pack ("Installed" table). Skills from the "On request" table that Factory added for this owner are fine; note them in the report.
