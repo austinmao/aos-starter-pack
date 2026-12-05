@@ -13,3 +13,5 @@ A8e. Offer, as three choices:
 A8f. Optional extra: "I can also add a Concierge for travel, shopping and errands." If yes, the Factory builds it from `bots/concierge/` and audits it.
 
 Done when: audit clean, routines chosen, the owner picked what's next.
+
+At the end of A8: switch off the "Setup keep-going" routine (it comes back on if the owner starts Part B).

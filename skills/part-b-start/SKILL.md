@@ -12,3 +12,4 @@ description: Start Part B (connect AOS, then grow) when the owner chooses it aft
 
 ## Grow stage (B14 to B26)
 4. After B13, show JOURNEY-MAP.md in plain words: which AOS promises the grow stage delivers. Start B14 when the owner says go.
+Switch the "Setup keep-going" routine (skill aos-lead-routines) back on for Part B, and off again at the end of B26.

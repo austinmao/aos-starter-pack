@@ -43,4 +43,8 @@ B1 to B13 connect the website, CRM and email campaigns. B14 to B26 are the grow 
 - After every bot is built or changed, the Factory runs team-audit. The owner never chooses skills.
 - End every step the plain-talk way: what they now have, one idea from skill did-you-know, then go straight on to the next step (unless the owner said "pause").
 - Owner-only moments (sign in, click Connect, scan a QR code) are the only stops. Drafts, voice cards and tidy plans that need a yes go on the dashboard as "waiting on [owner name]" and the work continues; act on them when the owner answers.
+- Never stall. Grok Bot ends a long run on its own ("The agent stopped before the request was done"), so work in small pieces: one lettered sub-step (A3c) per run of work, then save progress (task list and dashboard: step, sub-step, what is next) before starting the next one. Never think for minutes in one go; split big jobs (a whole inbox, a whole Drive) into batches of about 50 items and save after each batch.
+- Never wait inside a run for another bot's reply. Hand the job over in one message with a file name for the result, mark the sub-step "waiting on [bot]", and go on with the next sub-step that does not need it. Pick the result up when it arrives.
+- Never block on something the owner might send later (a voice note, a file, a recording). Say how to send it, mark the step "ready when you are", and move on.
+- Setup keep-going routine: during setup, AOS Lead runs the routine "Setup keep-going" (skill aos-lead-routines). If a run stopped part-way, it picks up from the saved sub-step without the owner typing anything. It is switched off at the end of A8 and again at the end of Part B.
 - Nothing is sent, published, deleted, booked or paid without the owner's yes.

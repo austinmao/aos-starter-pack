@@ -1,9 +1,10 @@
 # Step A7: Talk, and it gets done (voice notes to tasks)
 
-Goal: the owner speaks a voice note or finishes a recorded call, and AOS Lead turns it into tasks, drafts and calendar holds. About 15 minutes.
+Goal: whenever the owner sends a voice note or finishes a recorded call, AOS Lead turns it into tasks, drafts and calendar holds. About 5 minutes of setup. This step never waits for a recording.
 
-A7a. Show it: "Send me a voice note of a minute or two about what's on your mind this week." Run skill voice-to-tasks: summary, tasks with owners and dates, drafts and holds to approve. Add approved tasks to the task list.
-A7b. Ask, and do not wait (voice notes work without it; connect the recorder whenever they answer): "Do you record calls with Otter, Fireflies, Zoom or something else?" If yes, connect it in AOS Lead's chat (Connect apps) and test: the newest transcript's title.
-A7c. Run voice-to-tasks on their last recorded call: summary, follow-ups, a draft follow-up email (Communications), any meeting to book (Calendar). Nothing sent without a yes.
+A7a. Tell the owner in one message, and do not wait for an answer: "Any time you like, send me a voice note about what's on your mind, or tell me about a call you recorded. I'll turn it into tasks and drafts for you to approve." Install skill voice-to-tasks so it runs whenever a voice note or transcript arrives.
+A7b. Recorder, also without waiting: "If you record calls with Otter, Fireflies, Zoom or something else, connect it in my chat (+ or Connect apps) whenever suits you." If it is already connected, read the newest transcript's title as the test and run voice-to-tasks on that call.
+A7c. Do not search Drive, email or other bots for a recording, and do not ask another bot to look. If nothing has arrived yet, mark A7 "done (ready when you are)" on the dashboard and go straight on to A8.
+A7d. When the first voice note or transcript arrives later, whatever step you are on: run voice-to-tasks (summary, tasks with owners and dates, a draft follow-up through Communications, any meeting through Calendar), add one wins line to the dashboard, then return to where you were. Nothing is sent without a yes.
 
-Done when: one voice note or transcript turned into tasks shown for approval.
+Done when: voice-to-tasks is installed and the owner knows how to use it. A real voice note is a bonus, never a blocker.

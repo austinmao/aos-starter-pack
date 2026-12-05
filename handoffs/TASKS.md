@@ -10,7 +10,7 @@ Pack version: [from CHANGELOG.md]   Started: [date]   Talk style: [short / conte
 | A4 | Your calendar | todo | calendar login | |
 | A5 | Your files and backup | todo | Drive login | |
 | A6 | Your messages (optional) | todo | phone with WhatsApp | |
-| A7 | Voice notes to tasks | todo | a 1-minute voice note | |
+| A7 | Voice notes to tasks | todo | nothing (a voice note any time is a bonus) | |
 | A8 | Check, switch on, celebrate | todo | 10 min | |
 
 ## Part B (added by part-b-start if chosen)
