@@ -10,4 +10,4 @@ A3e. Quick win 2. Communications runs inbox-cleanup: newsletters and senders to 
 A3f. Communications learns the owner's email voice (voice-cards) and shows the cards. The owner corrects.
 A3g. Offer: "Want drafts for the three emails that matter most? You'll see them first; nothing is sent."
 
-Done when: every inbox passes, triage shown, voice cards approved.
+Done when: every inbox passes, triage shown, voice cards shown for approval (approval can come later; the work does not wait).

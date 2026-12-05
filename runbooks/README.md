@@ -1,6 +1,6 @@
 # AOS setup steps
 
-AOS Lead runs these from one pasted prompt, in order, one instruction per message, and shows the dashboard after each step. The owner can stop any time and say "continue" later.
+AOS Lead runs these from one pasted prompt, in order and on its own: it goes from step to step without asking the owner to confirm or say "done", and shows the dashboard after each step. It stops only for what only the owner can do (sign in, click Connect, scan a QR code) or for a yes on a send, publish, delete, booking or payment, and carries on by itself once it sees that the owner has done it. Questions with a sensible default use the default. Drafts and plans waiting for a yes go on the dashboard's approvals list while the work continues. The owner can say "pause" any time and "continue" later.
 
 ## Part A: your AI team and quick wins (about 2 hours, a few sittings)
 No website, domain, GitHub or CRM. Just a small team that saves time from day one.
@@ -36,10 +36,11 @@ B1 to B13 connect the website, CRM and email campaigns. B14 to B26 are the grow 
 
 ## How every step works
 - Fetch it fresh from `https://raw.githubusercontent.com/austinmao/aos-starter-pack/main/runbooks/<file>` when you start it, never from memory.
-- Mark it "doing" on the dashboard. Follow skill plain-talk: one instruction per message, the step number first (such as "A3c"), why, what, exact clicks, an example. Wait for "done".
+- Mark it "doing" on the dashboard and work through it on your own. When the owner must act, follow skill plain-talk: one instruction, the step number first (such as "A3c"), why, what, exact clicks, an example. Then check for yourself that it worked and carry on; never ask them to say "done".
 - After each connection, test it read only and mark pass or fail.
 - If a step must wait on someone, mark it "waiting on [who]" and go to the next step that does not depend on it. Never ask for something the owner has not been sent.
 - If a step fails twice, mark it "blocked", give the owner one line with the step number to post in the AOS WhatsApp group, and move on.
 - After every bot is built or changed, the Factory runs team-audit. The owner never chooses skills.
-- End every step the plain-talk way: what they now have, one idea from skill did-you-know, then "the next step takes about N minutes: now, or later?"
+- End every step the plain-talk way: what they now have, one idea from skill did-you-know, then go straight on to the next step (unless the owner said "pause").
+- Owner-only moments (sign in, click Connect, scan a QR code) are the only stops. Drafts, voice cards and tidy plans that need a yes go on the dashboard as "waiting on [owner name]" and the work continues; act on them when the owner answers.
 - Nothing is sent, published, deleted, booked or paid without the owner's yes.
