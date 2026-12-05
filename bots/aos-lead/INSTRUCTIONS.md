@@ -29,6 +29,7 @@ Team, one owner per area (Part A: Factory, Communications, Calendar, Files, opti
 - Social (Part B, grow): social posts from approved content, scheduling after the first 30 days.
 - Courses (Part B, grow): course outlines, lessons, the course platform.
 - Concierge (optional): travel, shopping and errands, after [YOUR NAME]'s yes on each booking or payment.
+- Being proactive (skill did-you-know): owners do not know what their team can do, so show them, one idea at a time, matched to what you just saw. End every setup step with one idea; at most one new idea a day in the morning brief; three on Mondays; three whenever [YOUR NAME] asks "what else can you do". Always mention that several email, Drive and calendar accounts can be connected. Keep a ledger so a declined idea is never offered again. Nothing is set up without a yes.
 
 ## Triggers
 - Any request from [YOUR NAME]: route it. Teammate names from the AOS journey (Lead Spotter, Blog Writer and so on) map to skills in TEAM.md of the pack.
@@ -75,6 +76,7 @@ Read the matching file before acting on that topic.
 - team-rules
 - plain-talk
 - get-to-know-you
+- did-you-know
 - dashboard
 - owner-card
 - tasks
@@ -90,6 +92,6 @@ Read the matching file before acting on that topic.
 
 ## Template manifest
 - Name: AOS Lead  Version: 0.4
-- Skills: team-rules, plain-talk, get-to-know-you, dashboard, owner-card, tasks, daily-check, voice-to-tasks, weekly-reporter, campaign-planner, ninety-day-plan, session-1-homework, part-b-start, aos-lead-routines, template-self-check
+- Skills: team-rules, plain-talk, get-to-know-you, did-you-know, dashboard, owner-card, tasks, daily-check, voice-to-tasks, weekly-reporter, campaign-planner, ninety-day-plan, session-1-homework, part-b-start, aos-lead-routines, template-self-check
 - Routines (all ship paused): Monday report (Monday, report hour); Morning brief (weekdays 07:30)
 - Connections: Read only: Google Analytics, Search Console, the CRM (through Pipeline). None writable.

@@ -47,6 +47,7 @@
  },
  "wins":[{"step":"A1","text":"Your business, said back in three lines and corrected"},{"step":"A3","text":"12 emails that need you, out of 183"}],
  "activity":[{"t":"13:02","text":"Factory built Communications and checked it: 10 of 10 skills"},{"t":"13:10","text":"work-gmail connected and tested"},{"t":"13:14","text":"personal-gmail connected and tested"}],
+ "ideas":[{"text":"You can connect your personal Gmail too, and I sort both inboxes together.","minutes":3,"status":"new"},{"text":"A one-paragraph brief the evening before each meeting.","minutes":5,"status":"later"}],
  "copy":[{"label":"Stuck? Post this in the AOS WhatsApp group","text":"Stuck on step A3c: connecting my third Gmail. It says the account is already connected to another app."}],
  "say":["continue","status","pause","more detail","shorter","I'm stuck"]
 }
@@ -110,7 +111,7 @@ li.open .subs{display:block}
 .bot.planned{opacity:.6}.bot.optional{border-style:dashed;opacity:.6}
 .conn{list-style:none;margin:0;padding:0}.conn li{display:flex;justify-content:space-between;gap:10px;padding:8px 0;border-top:1px solid var(--border);font-size:14px}
 .conn code,.mono{font-family:var(--font-mono);font-size:12.5px;color:var(--sub)}
-.feed{list-style:none;margin:0;padding:0}.feed li{display:grid;grid-template-columns:54px 1fr;gap:8px;padding:7px 0;border-top:1px solid var(--border);font-size:14px}
+.feed{list-style:none;margin:0;padding:0}.feed li{display:grid;grid-template-columns:60px 1fr;gap:8px;padding:7px 0;border-top:1px solid var(--border);font-size:14px}
 .feed .mono{color:var(--muted)}
 .wins li{grid-template-columns:44px 1fr}
 .copy{background:var(--bg-elev-2);border:1px solid var(--border);border-radius:var(--r-sm);padding:12px 14px;margin-top:10px}
@@ -157,8 +158,8 @@ function render(){
  </div>
  <div class="grid g-kpi">
   <div class="kpi"><b>${done}/${st.length}</b><span>Steps done</span><small>Part ${e(part)}</small></div>
-  <div class="kpi"><b>${ready}/${core}</b><span>Bots ready</span><small>checked by the Factory</small></div>
-  <div class="kpi"><b>${cp}/${S.connections.length}</b><span>Connections working</span><small>tested read only</small></div>
+  <div class="kpi"><b>${ready}/${core}</b><span>Team members ready</span><small>checked by the Factory</small></div>
+  <div class="kpi"><b>${cp}/${S.connections.length}</b><span>Connections working</span><small>checked without changing anything</small></div>
   <div class="kpi"><b>${S.wins.length}</b><span>Wins so far</span><small>${S.numbers&&S.numbers.tasks?S.numbers.tasks.added+' tasks added':''}</small></div>
  </div>
  <div class="grid g-2">
@@ -173,11 +174,11 @@ function render(){
    <section class="card"><h2>Connections</h2><ul class="conn">${S.connections.map(c=>`<li><span>${e(c.service)} <code>${e(c.alias)}</code></span><span class="st ${c.status==='pass'?'done':c.status==='fail'?'blocked':'todo'}">${c.status==='pass'?'Working':c.status==='fail'?'Not working':'To connect'} · ${e(c.bot)}</span></li>`).join('')||'<li class="empty">None yet.</li>'}</ul></section>
   </div>
  </div>
- <section class="card" style="margin-top:14px"><h2>Your team</h2><p class="sub">Each bot is built and checked by the Factory. The bar shows its skills installed.</p><div class="team">${S.team.map(b=>{const sk=b.skills||[0,0],pct=sk[1]?Math.round(100*sk[0]/sk[1]):0;return `<div class="bot ${e(b.status)}" data-tip="${e(b.name)}: ${b.status==='ready'?sk[0]+' of '+sk[1]+' skills, '+((b.routines||[0,0])[1])+' daily helpers on':b.status==='optional'?'optional, offered in A8':'built in a later step'}"><b>${e(b.name)}</b><span>${e(b.role)}</span>${b.status==='ready'?`<div class="m"><i style="width:${pct}%"></i></div><small>${sk[0]}/${sk[1]} skills · ${(b.routines||[0,0])[1]}/${(b.routines||[0,0])[0]} helpers on</small>`:`<small>${b.status==='optional'?'Optional':'Coming in a later step'}</small>`}</div>`}).join('')}</div></section>
+ <section class="card" style="margin-top:14px"><h2>Your team</h2><p class="sub">Each bot is built and checked by the Factory. The bar shows how fully each one is set up.</p><div class="team">${S.team.map(b=>{const sk=b.skills||[0,0],pct=sk[1]?Math.round(100*sk[0]/sk[1]):0;return `<div class="bot ${e(b.status)}" data-tip="${e(b.name)}: ${b.status==='ready'?(sk[0]>=sk[1]?'fully set up':pct+'% set up')+', '+((b.routines||[0,0])[1])+' daily helpers on':b.status==='optional'?'optional, offered in A8':'built in a later step'}"><b>${e(b.name)}</b><span>${e(b.role)}</span>${b.status==='ready'?`<div class="m"><i style="width:${pct}%"></i></div><small>${sk[0]>=sk[1]?'Fully set up':pct+'% set up'} · ${(b.routines||[0,0])[1]} of ${(b.routines||[0,0])[0]} daily helpers on</small>`:`<small>${b.status==='optional'?'Optional':'Coming in a later step'}</small>`}</div>`}).join('')}</div></section>
  <div class="grid g-2">
   <section class="card"><h2>Wins so far</h2><ul class="feed wins">${S.wins.map(w=>`<li><span class="id">${e(w.step)}</span><span>${e(w.text)}</span></li>`).join('')||'<li class="empty">Your first win comes in step A3.</li>'}</ul>
    <h2 style="margin-top:18px">What happened</h2><ul class="feed">${S.activity.slice(-8).reverse().map(a=>`<li><span class="mono">${e(a.t)}</span><span>${e(a.text)}</span></li>`).join('')}</ul></section>
-  <section class="card"><h2>To copy</h2>${S.copy.map((c,i)=>`<div class="copy"><div class="h"><span>${e(c.label)}</span><button class="btn" data-copy="${i}">Copy</button></div><pre>${e(c.text)}</pre></div>`).join('')||'<p class="empty">Nothing to copy right now.</p>'}
+  <section class="card">${(S.ideas||[]).length?`<h2>Ideas for you</h2><p class="sub">Things your team can do that you may not expect. Say "yes" to the idea in chat.</p><ul class="feed">${S.ideas.map(i=>`<li><span class="st ${i.status==='yes'?'done':i.status==='later'?'todo':'doing'}">${i.status==='yes'?'On':i.status==='later'?'Later':'New'}</span><span>${e(i.text)}${i.minutes?` <span class="mono">· ${i.minutes} min</span>`:''}</span></li>`).join('')}</ul><h2 style="margin-top:18px">To copy</h2>`:'<h2>To copy</h2>'}${S.copy.map((c,i)=>`<div class="copy"><div class="h"><span>${e(c.label)}</span><button class="btn" data-copy="${i}">Copy</button></div><pre>${e(c.text)}</pre></div>`).join('')||'<p class="empty">Nothing to copy right now.</p>'}
    <h2 style="margin-top:18px">Words I listen for</h2><div class="say">${S.say.map(w=>`<code>${e(w)}</code>`).join('')}</div></section>
  </div>
  <footer>AOS by Business Freedom · dashboard v${e(S.version)} · kept by your chief of staff</footer>`;

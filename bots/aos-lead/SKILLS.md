@@ -5,6 +5,7 @@ Install each from `skills/<name>/SKILL.md` in the AOS pack as a real skill file,
 - team-rules
 - plain-talk
 - get-to-know-you
+- did-you-know
 - dashboard
 - owner-card
 - tasks

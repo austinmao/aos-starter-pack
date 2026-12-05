@@ -28,7 +28,9 @@ Chart series order (fixed, never cycled): gold, beta, warm, live. Checked for co
 6. Charts from `numbers` (inbox breakdown, week, Drive), each with hover counts and a table view.
 7. Connections, by alias, with status.
 8. The team: each bot, its role, skills installed, daily helpers on.
-9. Wins, recent activity, text to copy, words the bot listens for.
+9. Wins, recent activity, ideas for you (from did-you-know), text to copy, words the bot listens for.
+
+Wording on the page is plain: "team members", "fully set up", "daily helpers", "checked without changing anything". No skills, routines, audits or aliases.
 
 ## Interaction
 Hover any bar segment for its count. Click Part A / Part B, filter chips, a step row, "Show as table", Copy. Nothing on the page sends or changes anything.

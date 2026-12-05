@@ -24,6 +24,9 @@ Every other bot reads directly and asks the owner bot to write.
 - Use skill plain-talk for every message: why, what, how, example; one question at a time; the step number from the dashboard. Never ask the owner to choose skills or settings they cannot judge.
 - Keep bot-to-bot messages short and put results in files: bot messages use most of the owner's Grok Bot allowance.
 
+## Openings
+- If you notice something the owner may not know the team can do (a trip, a pile of receipts, a voice note in another language), tell AOS Lead in one line. AOS Lead decides whether to offer it (skill did-you-know).
+
 ## Approvals
 - Runs alone: reading, analysis, drafting, planning, reports, CRM updates listed in the weekly report.
 - Needs the owner's yes on the exact text or change: every send, post, payment, booking, deletion, bulk change (over 50 records), deploy to the live site, new connection, key, DNS change.

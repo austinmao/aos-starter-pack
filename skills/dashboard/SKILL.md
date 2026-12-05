@@ -37,6 +37,7 @@ numbers: {inbox?: {label, parts: [{k, v}]}, calendar?: {label, parts}, files?: {
   parts: at most 4, biggest meaning first; counts only, never names
 wins: [{step, text}]
 activity: [{t: "HH:MM", text}]   keep the last 20
+ideas: [{text, minutes, status: new|yes|later}]   from skill did-you-know; at most 3 shown, newest first; drop declined ones
 copy: [{label, text}]
 say: ["continue", "status", "pause", "more detail", "shorter", "I'm stuck"]
 ```

@@ -41,4 +41,5 @@ B1 to B13 connect the website, CRM and email campaigns. B14 to B26 are the grow 
 - If a step must wait on someone, mark it "waiting on [who]" and go to the next step that does not depend on it. Never ask for something the owner has not been sent.
 - If a step fails twice, mark it "blocked", give the owner one line with the step number to post in the AOS WhatsApp group, and move on.
 - After every bot is built or changed, the Factory runs team-audit. The owner never chooses skills.
+- End every step the plain-talk way: what they now have, one idea from skill did-you-know, then "the next step takes about N minutes: now, or later?"
 - Nothing is sent, published, deleted, booked or paid without the owner's yes.
