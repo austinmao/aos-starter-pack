@@ -7,6 +7,8 @@ One line per change: `bot or skill: what changed`. The Factory reads this each M
 - bots: each bot's SKILLS.md now loads the matching new skills (for example grill-me on AOS Lead and Factory, ghostwriter and voice-learning on Communications, copywriting and lead-magnets on Content, seo-audit and cro on Site).
 - skills/CATALOG.md: which skills each bot loads, and the on-request shelf that Factory installs from when the owner asks for something new.
 - team-audit: checks skills against skills/CATALOG.md.
+- skills: hallmark (Nutlope, MIT) design skill. Engineering uses it for every design change (standing rule in its instructions, code-change and page-builder point to it); Brand writes design.md in the form Hallmark reads; the dashboard is never restyled by tenants' bots.
+- promise check: Brand gains offers and pricing (offer.md and product.md promise); churn-prevention moved off Pipeline to the on-request shelf (it is written for software subscriptions).
 
 ## v0.4 (draft, not released)
 - non-technical pass: plain-talk gets a message shape (result first, one ask, where to click in the sidebar, end-of-step offer) and a words-to-swap glossary; dashboard wording made plain; Part A steps invite several email, calendar and Drive accounts.

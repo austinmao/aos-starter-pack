@@ -42,3 +42,4 @@ copy: [{label, text}]
 say: ["continue", "status", "pause", "more detail", "shorter", "I'm stuck"]
 ```
 In Part B, add steps B1 to B13 (and B14 to B26 later) with part "B", and the Part B bots to `team` as they are built.
+Never restyle the dashboard: its look is fixed by dashboard/DESIGN.md so every tenant sees the same thing. Pack maintainers change the design with the skill hallmark under that DESIGN.md; tenants' bots only change the STATE JSON.

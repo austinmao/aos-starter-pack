@@ -36,6 +36,7 @@ Skills in this pack written by other people, with their licence. Each copy keeps
 | grill-with-docs | mattpocock/skills | MIT |
 | grilling | mattpocock/skills | MIT |
 | handoff | mattpocock/skills | MIT |
+| hallmark | nutlope/hallmark@04977e1 (same commit as the owner's reviewed copy; image generation and git hooks left out) | MIT |
 | humanizer | owner Grok Bot backup (rewrite of blader/humanizer by Siqi Chen) | MIT |
 | image | coreyhaines31/marketingskills | MIT |
 | influencer-marketing | coreyhaines31/marketingskills | MIT |

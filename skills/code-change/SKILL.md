@@ -13,3 +13,4 @@ description: How Engineering makes any website or code change: branch, pull requ
 6. Send AOS Lead: the two lines, the preview link, the pull request link.
 7. Merge to main only after the owner's own yes on that preview. Then open the live page and confirm the change is there. Report the live link.
 8. If the live page is wrong, revert the merge at once and tell AOS Lead.
+Design changes: any change to how a page or form looks runs through the skill hallmark first (the site's DESIGN.md is the locked brand system), then this procedure. Text-only edits skip it.

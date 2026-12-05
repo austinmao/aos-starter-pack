@@ -18,4 +18,5 @@ Install each from `skills/<name>/SKILL.md` in the AOS pack as a real skill file,
 - site-architecture
 - schema
 - popups
+- hallmark
 - template-self-check

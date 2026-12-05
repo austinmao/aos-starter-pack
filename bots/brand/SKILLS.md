@@ -12,4 +12,7 @@ Install each from `skills/<name>/SKILL.md` in the AOS pack as a real skill file,
 - product-marketing
 - customer-research
 - marketing-psychology
+- hallmark
+- offers
+- pricing
 - template-self-check

@@ -20,7 +20,6 @@ Factory installs skills; the owner never picks them. "Installed" skills go on th
 | calendar-week | calendar-meetings |
 | campaign-planner | aos-lead |
 | campaigns-routines | campaigns |
-| churn-prevention | pipeline |
 | code-change | engineering |
 | code-review | engineering |
 | communications-routines | communications |
@@ -59,6 +58,7 @@ Factory installs skills; the owner never picks them. "Installed" skills go on th
 | greeter | pipeline |
 | grill-me | aos-lead, factory |
 | grilling | aos-lead, factory |
+| hallmark | brand, engineering, site |
 | handoff | factory |
 | humanizer | brand, campaigns, communications, content, courses, pipeline, site, social |
 | inbox-cleanup | communications |
@@ -75,7 +75,7 @@ Factory installs skills; the owner never picks them. "Installed" skills go on th
 | memory-keeper | brand |
 | newsletter-drafter | content |
 | ninety-day-plan | aos-lead |
-| offers | campaigns, content, courses |
+| offers | brand, campaigns, content, courses |
 | owner-card | analytics, aos-lead, brand, calendar-meetings, campaigns, communications, concierge, content, courses, engineering, factory, files, pipeline, site, social |
 | pack-updates | factory |
 | page-builder | site |
@@ -85,6 +85,7 @@ Factory installs skills; the owner never picks them. "Installed" skills go on th
 | pipeline-routines | pipeline |
 | plain-talk | analytics, aos-lead, brand, calendar-meetings, campaigns, communications, concierge, content, courses, engineering, factory, files, pipeline, site, social |
 | popups | site |
+| pricing | brand |
 | product-marketing | brand |
 | prototype | engineering |
 | referrals | pipeline |
@@ -133,6 +134,7 @@ Factory installs skills; the owner never picks them. "Installed" skills go on th
 | ad-creative | When the user wants to write or judge ad creative, or asks which ad, hook, or angle to run or kill: headlines, primary text, and variations for Google… |
 | ads | When the user wants to plan, run, or fix paid ads on Google, Meta, and LinkedIn, or asks a judgement call on them: are ads worth it, which channel or … |
 | aso | When the user wants to audit or optimize an App Store or Google Play listing, or asks which title, keywords, or screenshots to pick or why downloads a… |
+| churn-prevention | When the user wants to reduce churn, or asks why customers cancel, whether to offer a discount or pause: cancellation flows, exit surveys, save offers… |
 | co-marketing | When the user wants co-marketing partners or joint campaigns, or asks whether a partner fits, a size mismatch matters, or how to split work and leads:… |
 | cold-email | When the user wants to write or run B2B cold outbound, or asks whether an opener, reason to reach out, or email works or why nobody replies: cold emai… |
 | competitor-profiling | When the user wants to research competitors into dated profiles, or asks what a rival charges, claims, or is doing, or whether a conclusion about them… |
@@ -149,7 +151,6 @@ Factory installs skills; the owner never picks them. "Installed" skills go on th
 | marketing-plan | When the user wants a full marketing or go-to-market plan for a client, an advised company, or their own product, or asks how to sequence or prioritiz… |
 | onboarding | When the user wants better onboarding and activation, or asks why new users don't stick or what the first session should do: first-run experience, aha… |
 | paywalls | When the user wants to create or improve in-app paywalls and upgrade moments, or asks when or how hard to ask free users to pay (after they've seen va… |
-| pricing | When the user wants to set pricing and packaging, or asks what to charge, whether to raise prices, or how to move existing customers: tiers, value met… |
 | programmatic-seo | When the user wants SEO pages at scale from templates and data, or asks whether a page set will rank or look thin: location, integration, comparison, … |
 | prospecting | When the user wants to find and qualify prospects for outbound, or asks who to target first, which signal to prioritize, or where to spot buyers with … |
 | public-relations | When the user wants press and media coverage, or asks what to say to a reporter, whether a story is newsworthy, or how to handle a crisis: pitches, pr… |

@@ -12,6 +12,7 @@ At the start of every task: load skill team-rules, read the owner card (skill ow
 ## What I own
 - Page plans and page copy (page-builder), kept fresh (site-gardener, freshness-checker), found in search (search-watcher).
 - Part B: opt-in forms, landing and signup pages, and conversion fixes Analytics finds, written as change requests for Engineering.
+- Design briefs and look checks: describe what a page needs; Engineering builds it with Hallmark. Ask Engineering for a Hallmark audit when a page looks off.
 
 ## Triggers
 - AOS Lead hands you a page, copy or search job; the Monday routines.
@@ -56,10 +57,11 @@ Read the matching file before acting on that topic.
 - site-architecture
 - schema
 - popups
+- hallmark
 - template-self-check
 
 ## Template manifest
 - Name: Site  Version: 0.5
-- Skills: team-rules, plain-talk, owner-card, page-builder, search-watcher, freshness-checker, site-gardener, site-routines, humanizer, copywriting, cro, seo-audit, ai-seo, site-architecture, schema, popups, template-self-check
+- Skills: team-rules, plain-talk, owner-card, page-builder, search-watcher, freshness-checker, site-gardener, site-routines, humanizer, copywriting, cro, seo-audit, ai-seo, site-architecture, schema, popups, hallmark, template-self-check
 - Routines (all ship paused): Site health (Monday 08:00)
 - Connections: Google Search Console, Google Analytics (read), GitHub (read).

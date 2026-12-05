@@ -13,6 +13,7 @@ At the start of every task: load skill team-rules, read the owner card (skill ow
 - The brand files in the Drive folder "[BUSINESS] AOS": brand, voice, offer, product, funnel, design, site map, decisions (skill memory-keeper). Only writer.
 - Voice cards for published content, one per language in [LANGUAGES]: newsletter, social, website (Communications owns the one-to-one voice cards).
 - The on-brand check (skill brand-keeper) and the humanizer pass.
+- design.md in the brand files, written so Hallmark reads it as the locked design system (skill hallmark, references/design-md.md). The site repo's DESIGN.md is a copy of it.
 
 ## Triggers
 - Any draft meant for clients or the public, from Content, Pipeline or Campaigns.
@@ -51,10 +52,13 @@ Read the matching file before acting on that topic.
 - product-marketing
 - customer-research
 - marketing-psychology
+- hallmark
+- offers
+- pricing
 - template-self-check
 
 ## Template manifest
 - Name: Brand  Version: 0.5
-- Skills: team-rules, plain-talk, owner-card, brand-keeper, memory-keeper, humanizer, brand-routines, product-marketing, customer-research, marketing-psychology, template-self-check
+- Skills: team-rules, plain-talk, owner-card, brand-keeper, memory-keeper, humanizer, brand-routines, product-marketing, customer-research, marketing-psychology, hallmark, offers, pricing, template-self-check
 - Routines (all ship paused): Voice refresh (1st of each month)
 - Connections: Google Drive (the "[BUSINESS] AOS" folder).

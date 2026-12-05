@@ -15,4 +15,5 @@ Install each from `skills/<name>/SKILL.md` in the AOS pack as a real skill file,
 - prototype
 - research
 - wacli
+- hallmark
 - template-self-check

@@ -6,19 +6,19 @@ Every promise on aos.businessfreedom.com/journey, and the step that delivers it.
 |---|---|---|---|---|
 | 0 | Accounts set up | B connect | B3 | AOS Lead |
 | 0 | Brand conversation | A, then B connect | A1, B9 | AOS Lead (get-to-know-you), Brand |
-| 1 | Brand sheet (brand.md, design.md) | B connect | B9 | Brand (brand-keeper) |
+| 1 | Brand sheet (brand.md, design.md) | B connect | B9 | Brand (brand-keeper, hallmark design.md) |
 | 1 | Brand Keeper, Memory Keeper | B connect | B4, B9 | Brand |
-| 2 | Offer and product (offer.md, product.md) | B grow | B16 | Brand |
+| 2 | Offer and product (offer.md, product.md) | B grow | B16 | Brand (offers, pricing, product-marketing) |
 | 2 | 5 outreach messages | B grow | B16 | Content, Communications |
 | 2-3 | Site map and page plans | B connect | B8, B12 | Site (page-builder) |
 | 3 | Drive, Docs, Calendar, Gmail connected | A | A3, A4, A5 | Communications, Calendar, Files |
 | 3 | Page Builder, Blog Writer | B connect | B4 | Site, Content |
-| 4 | Homepage and 2 pages of copy | B connect | B12 | Site |
+| 4 | Homepage and 2 pages of copy | B connect | B12 | Site (copywriting), Engineering (hallmark) |
 | 4 | Search Watcher, Freshness Checker | B connect | B4, B5 | Site |
-| 5 | Site live at your own domain | B grow | B17 | Engineering |
+| 5 | Site live at your own domain | B grow | B17 | Engineering (hallmark) |
 | 5 | Photos organized | A | A5 | Files (photo-organizer) |
 | 5 | Site Gardener | B connect | B4 | Site |
-| 6 | Opt-in form | B grow | B18 | Site, Engineering |
+| 6 | Opt-in form | B grow | B18 | Site, Engineering (hallmark) |
 | 6 | Lead magnet | B grow | B16 | Content (lead-magnet) |
 | 6 | Lead Spotter | B grow | B18 | Pipeline |
 | 6 | 24/7 Greeter | Later | B18 (off) | Pipeline (greeter) |

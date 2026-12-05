@@ -15,6 +15,5 @@ Install each from `skills/<name>/SKILL.md` in the AOS pack as a real skill file,
 - humanizer
 - sales-enablement
 - referrals
-- churn-prevention
 - sensitive-personal-data
 - template-self-check
