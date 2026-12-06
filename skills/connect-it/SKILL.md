@@ -28,3 +28,21 @@ The owner should never have to open another app to read you a status. Connect th
 | Website code and hosting | GitHub, Vercel | both | Connect apps |
 
 Connect a service in the chat of the bot that will use it. If that bot does not exist yet, connect it in AOS Lead's chat and move it when the bot is built.
+
+## What it is (say this before asking them to sign up or connect)
+Email, calendar and Drive need no explanation. Anything else gets two plain lines first: what it is, why they need it, then cost and time to sign up. Never just a name or a link.
+
+| Tool | What it is, in plain words | Why the owner needs it | Sign up |
+|---|---|---|---|
+| GitHub | Where your website's files live, like a Google Drive for your website, with every change saved. | Your website belongs to you, and your Engineering bot can fix and improve it safely. You never need to use it yourself. | github.com/signup, free, about 3 minutes |
+| Vercel | The service that puts your website on the internet and keeps it fast. | Every change your bots make shows up as a preview link before it goes live. | vercel.com/signup, "Continue with GitHub", free plan |
+| Resend | A sending service for newsletters and email sequences. | Bulk email from your own address lands in inboxes and doesn't put your normal inbox at risk. | resend.com/signup, free plan to start |
+| Attio | Your contact list app (CRM): everyone you know, where they came from, what they bought. | Your bots follow up with the right people at the right time. | attio.com, free plan to start |
+| HighLevel or Keap | Your existing contact list and marketing app. | Your bots read and update it instead of you. | already have it |
+| Composio | A connector service that lets your bots talk to Keap. | Keap has no direct connector. | composio.dev, free plan |
+| Your DNS host (Cloudflare, Hostinger, Hostnet...) | The settings for your web address, like the address book for your domain. | Email sending and your website need a few lines added there. | already have it (where you bought your domain) |
+| Google Analytics and Search Console | Google's free tools that count visitors and show how people find you. | Your weekly report shows real numbers. | free, sign in with Google |
+| Otter, Fireflies or Zoom recordings | Apps that record and transcribe calls. | Every call turns into tasks and follow-ups automatically. | optional |
+| WhatsApp through wacli | A helper that lets your bot read WhatsApp and draft replies. | Replies drafted in your voice; you approve every send. | optional, scan one QR code |
+
+GitHub has two parts: the connector (Connect apps) lets a bot read repositories; changing a website also needs Engineering's own sign-in with the GitHub CLI (step B4f), done with a one-time code on github.com/login/device.

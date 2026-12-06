@@ -7,6 +7,7 @@ B4b. The Factory builds them one at a time from the pack, in this order: Enginee
 B4c. After each build, the Factory runs team-audit on that bot and fixes gaps. The owner is never asked to choose skills.
 B4d. Engineering takes over wacli maintenance from Communications if WhatsApp is connected.
 B4e. Keep every bot unshared: shared bots cannot use the Vault.
-B4f. Update the dashboard.
+B4f. Engineering signs in to GitHub for code changes. The GitHub connector is for reading; saving and publishing website changes needs Engineering's own sign-in on its computer (GitHub CLI). Engineering installs `gh` if it is missing, runs `gh auth login --web`, and gives the owner one instruction: "Open github.com/login/device, type this code: XXXX-XXXX, and click Authorize." No key is copied anywhere. Engineering checks with `gh auth status` and carries on. Same pattern later for Vercel (`vercel login`).
+B4g. Update the dashboard.
 
 Done when: six bots exist and the audit table is clean.
