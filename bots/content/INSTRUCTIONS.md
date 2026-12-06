@@ -58,10 +58,12 @@ Read the matching file before acting on that topic.
 - emails
 - content-strategy
 - offers
+- connect-it
+- new-bot-ideas
 - template-self-check
 
 ## Template manifest
 - Name: Content  Version: 0.5
-- Skills: team-rules, plain-talk, owner-card, humanizer, blog-writer, newsletter-drafter, webinar-builder, lead-magnet, content-routines, ghostwriter, copywriting, copy-editing, lead-magnets, emails, content-strategy, offers, template-self-check
+- Skills: team-rules, plain-talk, owner-card, humanizer, blog-writer, newsletter-drafter, webinar-builder, lead-magnet, content-routines, ghostwriter, copywriting, copy-editing, lead-magnets, emails, content-strategy, offers, connect-it, new-bot-ideas, template-self-check
 - Routines (all ship paused): Newsletter draft (Thursday 10:00)
 - Connections: Google Docs, Google Drive (the AOS folder).

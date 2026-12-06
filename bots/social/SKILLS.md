@@ -13,4 +13,6 @@ Install each from `skills/<name>/SKILL.md` in the AOS pack as a real skill file,
 - social
 - community-marketing
 - influencer-marketing
+- connect-it
+- new-bot-ideas
 - template-self-check

@@ -55,10 +55,12 @@ Read the matching file before acting on that topic.
 - hallmark
 - offers
 - pricing
+- connect-it
+- new-bot-ideas
 - template-self-check
 
 ## Template manifest
 - Name: Brand  Version: 0.5
-- Skills: team-rules, plain-talk, owner-card, brand-keeper, memory-keeper, humanizer, brand-routines, product-marketing, customer-research, marketing-psychology, hallmark, offers, pricing, template-self-check
+- Skills: team-rules, plain-talk, owner-card, brand-keeper, memory-keeper, humanizer, brand-routines, product-marketing, customer-research, marketing-psychology, hallmark, offers, pricing, connect-it, new-bot-ideas, template-self-check
 - Routines (all ship paused): Voice refresh (1st of each month)
 - Connections: Google Drive (the "[BUSINESS] AOS" folder).

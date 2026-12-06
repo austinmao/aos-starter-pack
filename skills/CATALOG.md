@@ -25,6 +25,7 @@ Factory installs skills; the owner never picks them. "Installed" skills go on th
 | communications-routines | communications |
 | community-marketing | social |
 | concierge-routines | concierge |
+| connect-it | every bot |
 | contact-rememberer | pipeline |
 | content-routines | content |
 | content-strategy | content |
@@ -44,6 +45,7 @@ Factory installs skills; the owner never picks them. "Installed" skills go on th
 | emails | campaigns, content |
 | engineering-routines | engineering |
 | errands | concierge |
+| esp-choice | aos-lead, campaigns |
 | events | campaigns |
 | experiment-log | analytics |
 | factory-routines | factory |
@@ -73,17 +75,18 @@ Factory installs skills; the owner never picks them. "Installed" skills go on th
 | marketing-psychology | brand |
 | meeting-setup | calendar-meetings |
 | memory-keeper | brand |
+| new-bot-ideas | every bot |
 | newsletter-drafter | content |
 | ninety-day-plan | aos-lead |
 | offers | brand, campaigns, content, courses |
-| owner-card | analytics, aos-lead, brand, calendar-meetings, campaigns, communications, concierge, content, courses, engineering, factory, files, pipeline, site, social |
+| owner-card | every bot |
 | pack-updates | factory |
 | page-builder | site |
 | part-b-start | aos-lead |
 | photo-organizer | files |
 | pipeline-mover | pipeline |
 | pipeline-routines | pipeline |
-| plain-talk | analytics, aos-lead, brand, calendar-meetings, campaigns, communications, concierge, content, courses, engineering, factory, files, pipeline, site, social |
+| plain-talk | every bot |
 | popups | site |
 | pricing | brand |
 | product-marketing | brand |
@@ -114,8 +117,8 @@ Factory installs skills; the owner never picks them. "Installed" skills go on th
 | teach | aos-lead |
 | team-audit | factory |
 | team-backup | engineering |
-| team-rules | analytics, aos-lead, brand, calendar-meetings, campaigns, communications, concierge, content, courses, engineering, factory, files, pipeline, site, social |
-| template-self-check | analytics, aos-lead, brand, calendar-meetings, campaigns, communications, concierge, content, courses, engineering, factory, files, pipeline, site, social |
+| team-rules | every bot |
+| template-self-check | every bot |
 | transcript-healthcheck | factory |
 | voice-cards | communications |
 | voice-learning | communications |

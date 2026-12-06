@@ -19,4 +19,6 @@ Install each from `skills/<name>/SKILL.md` in the AOS pack as a real skill file,
 - schema
 - popups
 - hallmark
+- connect-it
+- new-bot-ideas
 - template-self-check

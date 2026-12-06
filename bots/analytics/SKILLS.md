@@ -12,4 +12,6 @@ Install each from `skills/<name>/SKILL.md` in the AOS pack as a real skill file,
 - analytics
 - ab-testing
 - attribution
+- connect-it
+- new-bot-ideas
 - template-self-check

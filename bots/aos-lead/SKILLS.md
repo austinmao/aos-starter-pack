@@ -22,4 +22,7 @@ Install each from `skills/<name>/SKILL.md` in the AOS pack as a real skill file,
 - wait-what
 - teach
 - sensitive-personal-data
+- connect-it
+- new-bot-ideas
+- esp-choice
 - template-self-check

@@ -15,4 +15,7 @@ Install each from `skills/<name>/SKILL.md` in the AOS pack as a real skill file,
 - events
 - marketing-ideas
 - offers
+- connect-it
+- new-bot-ideas
+- esp-choice
 - template-self-check

@@ -47,4 +47,6 @@ B1 to B13 connect the website, CRM and email campaigns. B14 to B26 are the grow 
 - Never wait inside a run for another bot's reply. Hand the job over in one message with a file name for the result, mark the sub-step "waiting on [bot]", and go on with the next sub-step that does not need it. Pick the result up when it arrives.
 - Never block on something the owner might send later (a voice note, a file, a recording). Say how to send it, mark the step "ready when you are", and move on.
 - Setup keep-going routine: during setup, AOS Lead runs the routine "Setup keep-going" (skill aos-lead-routines). If a run stopped part-way, it picks up from the saved sub-step without the owner typing anything. It is switched off at the end of A8 and again at the end of Part B.
+- Connecting a service: skill connect-it. Ask which one they use (choices, recommendation first), post its connection card, then check it yourself. Never ask the owner to open another app and read you a status.
+- After every new bot passes team-audit, AOS Lead seeds it with skill new-bot-ideas: three ideas shown to the owner without pausing setup.
 - Nothing is sent, published, deleted, booked or paid without the owner's yes.

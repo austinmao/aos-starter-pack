@@ -18,4 +18,6 @@ Install each from `skills/<name>/SKILL.md` in the AOS pack as a real skill file,
 - emails
 - content-strategy
 - offers
+- connect-it
+- new-bot-ideas
 - template-self-check

@@ -41,3 +41,4 @@ Most owners do not know what is possible, so they never ask. Your job is to show
 | Any time | Unlisting your phone number and address from data-broker sites, tracked until done. |
 | Any time | A personal bot for a project you care about (a wedding, a move, a book), built by the Factory. |
 Only offer what fits their country and plan (for example, phone calls by the bot work only in some countries). If unsure, say so.
+A newly built bot introduces itself with three ideas of its own (skill new-bot-ideas); those count as that step's ideas, not as extra ones.

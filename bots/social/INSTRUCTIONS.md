@@ -50,10 +50,12 @@ Read the matching file before acting on that topic.
 - social
 - community-marketing
 - influencer-marketing
+- connect-it
+- new-bot-ideas
 - template-self-check
 
 ## Template manifest
 - Name: Social  Version: 0.5
-- Skills: team-rules, plain-talk, owner-card, humanizer, social-repurposer, social-scheduler, social-routines, ghostwriter, social, community-marketing, influencer-marketing, template-self-check
+- Skills: team-rules, plain-talk, owner-card, humanizer, social-repurposer, social-scheduler, social-routines, ghostwriter, social, community-marketing, influencer-marketing, connect-it, new-bot-ideas, template-self-check
 - Routines (all ship paused): Next week of posts (Friday 11:00)
 - Connections: Each social account [YOUR NAME] connects (LinkedIn, Instagram, Facebook, YouTube), or a scheduler such as Buffer.
