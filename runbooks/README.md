@@ -38,6 +38,7 @@ B1 to B13 connect the website, CRM and email campaigns. B14 to B26 are the grow 
 - Fetch it fresh from `https://raw.githubusercontent.com/austinmao/aos-starter-pack/main/runbooks/<file>` when you start it, never from memory.
 - Mark it "doing" on the dashboard and work through it on your own. When the owner must act, follow skill plain-talk: one instruction, the step number first (such as "A3c"), why, what, exact clicks, an example. Then check for yourself that it worked and carry on; never ask them to say "done".
 - After each connection, test it read only and mark pass or fail.
+- A step is marked "waiting" only after its ask has actually been sent or shown, and the note says on whom and for what (for example "waiting on Business Freedom: brand files in the Drive folder"). The keep-going routine rechecks waiting steps.
 - If a step must wait on someone, mark it "waiting on [who]" and go to the next step that does not depend on it. Never ask for something the owner has not been sent.
 - If a step fails twice, mark it "blocked", give the owner one line with the step number to post in the AOS WhatsApp group, and move on.
 - After every bot is built or changed, the Factory runs team-audit. The owner never chooses skills.

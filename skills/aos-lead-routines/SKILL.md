@@ -10,7 +10,12 @@ Routine prompt skeleton: purpose, inputs (read only where possible), send-log ch
 
 ## Setup keep-going
 Schedule: every 15 minutes while setup is under way. State on install: ON from step A1 (the one routine that does not wait for A8, because its only job is to stop setup from stalling). Switch it off at the end of A8 and at the end of Part B, and whenever the owner says "pause".
-Read the task list and the dashboard. If a step or sub-step is "doing" and nothing has happened for 15 minutes, and it is not waiting on the owner or another bot, continue it from the saved sub-step in a short run (one sub-step, then save). If everything left is waiting on the owner, do nothing and send nothing. Never repeat a message the owner has already seen. Output: dashboard updated. Failure: one line to the owner with the step number.
+Read the task list and the dashboard. Go through every step that is not done, in order:
+- "doing" with nothing new for 15 minutes: continue it from the saved sub-step in a short run (one sub-step, then save).
+- "waiting": check whether the blocker has cleared (a file arrived, an email or invite came in, a connection now works, the owner answered in any chat). If it has, mark it "doing" and continue. If the ask was never actually shown to the owner, show it now (one message), then keep it "waiting".
+- "waiting" on the owner for more than a day: re-ask once, in one line, with the skip option if the step has one. Never more than once a day.
+- Then do the next "todo" step that does not depend on anything still waiting.
+If nothing can move, do nothing and send nothing. Never repeat a message the owner has already seen. Output: dashboard updated. Failure: one line to the owner with the step number.
 
 ## Monday report
 Schedule: Monday at the report hour, owner's time zone. State on install: paused.
