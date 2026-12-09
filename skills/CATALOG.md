@@ -80,7 +80,7 @@ Factory installs skills; the owner never picks them. "Installed" skills go on th
 | ninety-day-plan | aos-lead |
 | offers | brand, campaigns, content, courses |
 | owner-card | every bot |
-| pack-updates | factory |
+| pack-updates | aos-lead, factory |
 | page-builder | site |
 | part-b-start | aos-lead |
 | photo-organizer | files |
@@ -112,6 +112,7 @@ Factory installs skills; the owner never picks them. "Installed" skills go on th
 | social-repurposer | social |
 | social-routines | social |
 | social-scheduler | social |
+| support-status | aos-lead |
 | tasks | aos-lead |
 | tdd | engineering |
 | teach | aos-lead |
@@ -120,6 +121,7 @@ Factory installs skills; the owner never picks them. "Installed" skills go on th
 | team-rules | every bot |
 | template-self-check | every bot |
 | transcript-healthcheck | factory |
+| usage-guard | aos-lead, factory |
 | voice-cards | communications |
 | voice-learning | communications |
 | voice-to-tasks | aos-lead |

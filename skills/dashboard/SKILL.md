@@ -18,6 +18,7 @@ The page is pre-built in the AOS brand: `dashboard/DASHBOARD.html` in the AOS pa
 - When a bot is built and passes team-audit: set it "ready" with `skills` [found, expected] and `routines` [total, switched on].
 - When a connection is tested: add or update it with status "pass", "fail" or "todo".
 - When a step delivers something the owner can see: add one `wins` line in plain words, and fill `numbers` (inbox parts in A3, calendar parts in A4, files parts in A5, tasks in A7).
+- Have these ready (A1h): each account from `handoffs/HAVE-THESE-READY.md` is a `connections` row, "todo" until it passes.
 - `copy`: the line to post if stuck, or any text the owner must paste somewhere. Never keys, passwords or private message text.
 - If artifacts fail to show, give the same content as a Google Doc "My AOS dashboard" in the Drive folder and say so once.
 
@@ -27,7 +28,8 @@ version: 1
 owner: {name, business, website}
 updated: "YYYY-MM-DDTHH:MM" (owner's time zone)
 part: "A" or "B"
-talkStyle: "short" | "context" | "full"
+talkStyle: "hand-held" | "coached" | "self-serve"   (the comfort level from A1d; old values short/context/full map to self-serve/coached/hand-held)
+usage?: {level: "low" | "normal" | "high", note}   from skill usage-guard
 now: {step, title, needsYou, why, example}        one action only
 steps: [{id, part, title, status, minutes, optional?, note?, win?, sub?: [{id, title, status}]}]
   status: done | doing | waiting | blocked | todo | later   (waiting and blocked: put who or why in note)

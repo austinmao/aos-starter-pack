@@ -2,7 +2,16 @@
 
 One line per change: `bot or skill: what changed`. The Factory reads this each Monday.
 
-## v0.5 (draft, not released)
+## v0.6.0
+- updates arrive by themselves: new VERSION file. AOS Lead checks it on every "continue", at each sitting and on each keep-going run (skill pack-updates, rewritten); it updates itself between sub-steps and Factory updates the other bots (snapshot, update, team-audit). Finished steps are never redone; the owner gets one line.
+- one step list: steps/STEPS.json is the single source; scripts/build_steps.py generates handoffs/TASKS.md, handoffs/HAVE-THESE-READY.md, the runbooks/README.md step table and dashboard/steps.js. Each step carries the matching step of the Grok Bot Team Program letter (eric_step).
+- have these ready: handoffs/HAVE-THESE-READY.md lists the accounts for Part A and Part B; A1h shows Part A as "todo" connection rows on the dashboard.
+- test run: tests/SETUP-TEST.md, a pre-cohort run with pass rules (no done-waits, no read-a-status asks, a cut-off run resumes in 15 minutes, a VERSION bump updates the team) and a report table.
+- support status (opt-in): A1i asks once; skill support-status sends Business Freedom a short daily status (step, stuck items) only if the owner said yes. Never content, contacts or keys; the first one is shown before sending.
+- usage guard: skill usage-guard keeps a daily tally of bot-to-bot messages and long runs; when high, the keep-going routine runs hourly and non-essential checks pause. Usage shows on the dashboard.
+- from the Grok Bot Team Program letter: comfort levels (hand-held, coached, self-serve) with two ways through every technical step (plain-talk, A1d); A1g asks about existing bots and A2e has Factory review them (keep, merge, retire, leave outside); A1j map of jobs (one writer per system, protected time); A5c adds a Private folder and calls Drive the readable "digital brain"; A8b2 optional personalities and voices.
+
+## v0.5
 - no stuck waits (Austin's run stalled at B3c, 7 Dec): Business Freedom's addresses now live in handoffs/BUSINESS-FREEDOM.md (handoff and Drive share: team@mail.getglance.com), so bots never ask the owner for them; B3 prepares the share for a yes, offers "skip, I'll add brand files myself" and never blocks. The keep-going routine now rechecks "waiting" steps (blocker cleared, ask never shown, re-ask once a day) and moves on to independent steps; a step is marked waiting only after its ask was shown.
 - plain tool explanations and GitHub (Austin, live run, 6 Dec): connect-it gains a "What it is" table; every tool beyond email, calendar and Drive is explained in two plain lines before any sign-up. B2 rewritten: explain GitHub, sign up, connect the GitHub connector, read the username, draft an email to team@mail.getglance.com with it (sent after a yes); no more creating repos or pasting links. B4f: Engineering signs in with the GitHub CLI (one-time device code) because the connector is for reading; pushing site changes needs that sign-in.
 - proactive bots (Austin approved the list, 6 Dec): new skill new-bot-ideas. After each new bot passes its check-up, AOS Lead seeds it; the bot replies with three ideas matched to what it sees (alone, with a teammate, a daily or weekly helper), shown to the owner without pausing setup. Existing bots offer one joint idea when a teammate joins. Helpers start at A8 or B25; declined ideas never return.

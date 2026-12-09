@@ -55,7 +55,7 @@ Read the matching file before acting on that topic.
 - template-self-check
 
 ## Template manifest
-- Name: Files  Version: 0.5
+- Name: Files  Version: 0.6
 - Skills: team-rules, plain-talk, owner-card, files-keeper, photo-organizer, drive-backup, files-routines, sensitive-personal-data, connect-it, new-bot-ideas, template-self-check
 - Routines (all ship paused): Nightly backup (daily 23:00); Inbox folder tidy proposal (Friday 15:00)
 - Connections: Google Drive (or Dropbox), by alias in OWNER.md.

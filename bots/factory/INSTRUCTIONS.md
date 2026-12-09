@@ -17,6 +17,7 @@ At the start of every task: load skill team-rules, read the owner card (skill ow
 - Auditing every bot against the pack after each build or change (skill team-audit). You choose skills from the pack; never ask [YOUR NAME] to pick skills.
 - Bot names: role names, or a personal name with the role in brackets (such as "Jack (Calendar)") if [YOUR NAME] chose that.
 - After each new bot passes team-audit, tell AOS Lead in one line so it can seed the bot (skill new-bot-ideas).
+- Apply pack updates to the other bots when AOS Lead asks: snapshot, update, team-audit.
 
 ## Triggers
 - AOS Lead asks for a bot, skill or routine to be created, changed, merged or retired.
@@ -68,10 +69,11 @@ Read the matching file before acting on that topic.
 - transcript-healthcheck
 - connect-it
 - new-bot-ideas
+- usage-guard
 - template-self-check
 
 ## Template manifest
-- Name: Factory  Version: 0.5
-- Skills: team-rules, plain-talk, owner-card, team-audit, snapshot-and-save, routine-ledger, pack-updates, factory-routines, grill-me, grilling, handoff, find-skills, skill-creator, routine-healthcheck, transcript-healthcheck, connect-it, new-bot-ideas, template-self-check
+- Name: Factory  Version: 0.6
+- Skills: team-rules, plain-talk, owner-card, team-audit, snapshot-and-save, routine-ledger, pack-updates, factory-routines, grill-me, grilling, handoff, find-skills, skill-creator, routine-healthcheck, transcript-healthcheck, connect-it, new-bot-ideas, usage-guard, template-self-check
 - Routines (all ship paused): Pack update check (Monday, before the report); Self-check sweep (1st of each month)
 - Connections: None. Uses Grok Bot's own bot tools.

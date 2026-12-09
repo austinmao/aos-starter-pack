@@ -54,7 +54,7 @@ Read the matching file before acting on that topic.
 - template-self-check
 
 ## Template manifest
-- Name: Analytics  Version: 0.5
+- Name: Analytics  Version: 0.6
 - Skills: team-rules, plain-talk, owner-card, analytics-digest, funnel-review, experiment-log, analytics-routines, analytics, ab-testing, attribution, connect-it, new-bot-ideas, template-self-check
 - Routines (all ship paused): Numbers file (Monday 07:00); Funnel review (1st of each month)
 - Connections: Google Analytics 4 (read), Search Console (read), Vercel Analytics (read), Resend stats (read), the CRM through Pipeline.

@@ -160,7 +160,7 @@ function render(){
   <div class="kpi"><b>${done}/${st.length}</b><span>Steps done</span><small>Part ${e(part)}</small></div>
   <div class="kpi"><b>${ready}/${core}</b><span>Team members ready</span><small>checked by the Factory</small></div>
   <div class="kpi"><b>${cp}/${S.connections.length}</b><span>Connections working</span><small>checked without changing anything</small></div>
-  <div class="kpi"><b>${S.wins.length}</b><span>Wins so far</span><small>${S.numbers&&S.numbers.tasks?S.numbers.tasks.added+' tasks added':''}</small></div>
+  <div class="kpi"><b>${S.wins.length}</b><span>Wins so far</span><small>${S.usage?'Grok usage today: '+e(S.usage.level):(S.numbers&&S.numbers.tasks?S.numbers.tasks.added+' tasks added':'')}</small></div>
  </div>
  <div class="grid g-2">
   <section class="card"><h2>Steps</h2><p class="sub">Click a step to see its parts. Quote the step number if you need help.</p>

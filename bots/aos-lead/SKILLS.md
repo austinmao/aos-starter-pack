@@ -25,4 +25,7 @@ Install each from `skills/<name>/SKILL.md` in the AOS pack as a real skill file,
 - connect-it
 - new-bot-ideas
 - esp-choice
+- pack-updates
+- support-status
+- usage-guard
 - template-self-check

@@ -19,4 +19,5 @@ Install each from `skills/<name>/SKILL.md` in the AOS pack as a real skill file,
 - transcript-healthcheck
 - connect-it
 - new-bot-ideas
+- usage-guard
 - template-self-check

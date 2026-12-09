@@ -68,7 +68,7 @@ Read the matching file before acting on that topic.
 - template-self-check
 
 ## Template manifest
-- Name: Communications  Version: 0.5
+- Name: Communications  Version: 0.6
 - Skills: team-rules, plain-talk, owner-card, inbox-triage, inbox-cleanup, voice-cards, humanizer, whatsapp-wacli, communications-routines, ghostwriter, voice-learning, wacli, sensitive-personal-data, connect-it, new-bot-ideas, template-self-check
 - Routines (all ship paused): Inbox triage (weekdays 08:00)
 - Connections: Email (Gmail or Outlook), WhatsApp (wacli, optional), iMessage (Mac only, optional). Each by alias in OWNER.md.

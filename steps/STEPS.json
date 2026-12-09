@@ -1,0 +1,457 @@
+{
+ "version": "see CHANGELOG.md",
+ "steps": [
+  {
+   "id": "A1",
+   "part": "A",
+   "title": "Meet your chief of staff",
+   "you_get": "It reads your website, says back what it understood, sets your comfort level, maps the jobs in your business and shows your dashboard.",
+   "needs_you": "15 min",
+   "minutes": 15,
+   "file": "runbooks/part-a/A1-meet-your-chief-of-staff.md",
+   "eric_step": "Steps 1 and 4",
+   "accounts": []
+  },
+  {
+   "id": "A2",
+   "part": "A",
+   "title": "Your bot builder",
+   "you_get": "The Factory, the bot that builds and checks every other bot. It also reviews any bots you already have.",
+   "needs_you": "1 click",
+   "minutes": 10,
+   "file": "runbooks/part-a/A2-factory.md",
+   "eric_step": "Steps 6 and 7",
+   "accounts": []
+  },
+  {
+   "id": "A3",
+   "part": "A",
+   "title": "Your email",
+   "you_get": "Every inbox connected. What needs a reply, what can go, and drafts in your voice.",
+   "needs_you": "email logins",
+   "minutes": 25,
+   "file": "runbooks/part-a/A3-email.md",
+   "eric_step": "Steps 3 and 5",
+   "accounts": [
+    "email"
+   ]
+  },
+  {
+   "id": "A4",
+   "part": "A",
+   "title": "Your calendar",
+   "you_get": "Your week laid out, clashes found, buffers and focus time suggested.",
+   "needs_you": "calendar login",
+   "minutes": 15,
+   "file": "runbooks/part-a/A4-calendar.md",
+   "eric_step": "Steps 3 and 5",
+   "accounts": [
+    "calendar"
+   ]
+  },
+  {
+   "id": "A5",
+   "part": "A",
+   "title": "Your files and backup",
+   "you_get": "Drive mapped, a tidy plan you approve, a Private folder, and your team backed up every night.",
+   "needs_you": "Drive login",
+   "minutes": 20,
+   "file": "runbooks/part-a/A5-files.md",
+   "eric_step": "Steps 2 and 8",
+   "accounts": [
+    "drive"
+   ]
+  },
+  {
+   "id": "A6",
+   "part": "A",
+   "title": "Your messages (optional)",
+   "you_get": "WhatsApp replies drafted in your voice. You approve every send.",
+   "needs_you": "phone with WhatsApp",
+   "minutes": 20,
+   "file": "runbooks/part-a/A6-messages.md",
+   "eric_step": "",
+   "accounts": [
+    "whatsapp"
+   ]
+  },
+  {
+   "id": "A7",
+   "part": "A",
+   "title": "Talk, and it gets done",
+   "you_get": "Send a voice note any time, or connect your call recorder; get tasks and drafts back.",
+   "needs_you": "nothing",
+   "minutes": 5,
+   "file": "runbooks/part-a/A7-voice-notes.md",
+   "eric_step": "",
+   "accounts": [
+    "recorder"
+   ]
+  },
+  {
+   "id": "A8",
+   "part": "A",
+   "title": "Check, switch on, celebrate",
+   "you_get": "Every bot checked, personalities and voices chosen, the daily helpers you want switched on, and your choice of what comes next.",
+   "needs_you": "10 min",
+   "minutes": 15,
+   "file": "runbooks/part-a/A8-checkpoint.md",
+   "eric_step": "Steps 7 and 8",
+   "accounts": []
+  },
+  {
+   "id": "B1",
+   "part": "B",
+   "title": "Email sending",
+   "you_get": "Your sending service chosen and connected (Resend recommended), and records so campaigns send from your domain.",
+   "needs_you": "DNS login",
+   "minutes": 20,
+   "file": "runbooks/part-b/B1-email-domain.md",
+   "eric_step": "Step 10",
+   "accounts": [
+    "resend",
+    "dns"
+   ]
+  },
+  {
+   "id": "B2",
+   "part": "B",
+   "title": "Website handoff",
+   "you_get": "A free GitHub account, connected, and your username emailed to us so we can share your site with you.",
+   "needs_you": "GitHub",
+   "minutes": 10,
+   "file": "runbooks/part-b/B2-website-handoff.md",
+   "eric_step": "Step 10",
+   "accounts": [
+    "github"
+   ]
+  },
+  {
+   "id": "B3",
+   "part": "B",
+   "title": "Accounts",
+   "you_get": "Vercel, and your Drive folder shared with us for brand files.",
+   "needs_you": "Vercel",
+   "minutes": 10,
+   "file": "runbooks/part-b/B3-accounts.md",
+   "eric_step": "Step 10",
+   "accounts": [
+    "vercel"
+   ]
+  },
+  {
+   "id": "B4",
+   "part": "B",
+   "title": "Your AOS team",
+   "you_get": "Engineering, Brand, Content, Site, Pipeline, Campaigns, built and checked by the Factory.",
+   "needs_you": "1 OK",
+   "minutes": 20,
+   "file": "runbooks/part-b/B4-add-aos-team.md",
+   "eric_step": "Step 10",
+   "accounts": []
+  },
+  {
+   "id": "B5",
+   "part": "B",
+   "title": "Google for the AOS team",
+   "you_get": "Docs, Analytics and Search Console.",
+   "needs_you": "Google login",
+   "minutes": 15,
+   "file": "runbooks/part-b/B5-google.md",
+   "eric_step": "Step 10",
+   "accounts": [
+    "google"
+   ]
+  },
+  {
+   "id": "B6",
+   "part": "B",
+   "title": "CRM",
+   "you_get": "Your contacts connected, consent confirmed.",
+   "needs_you": "CRM login",
+   "minutes": 20,
+   "file": "runbooks/part-b/B6-crm.md",
+   "eric_step": "Step 10",
+   "accounts": [
+    "crm"
+   ]
+  },
+  {
+   "id": "B7",
+   "part": "B",
+   "title": "Campaigns email",
+   "you_get": "Sending tested: a test email, a broadcast and an unsubscribe.",
+   "needs_you": "nothing",
+   "minutes": 15,
+   "file": "runbooks/part-b/B7-campaigns-email.md",
+   "eric_step": "Step 10",
+   "accounts": []
+  },
+  {
+   "id": "B8",
+   "part": "B",
+   "title": "Website preview",
+   "you_get": "Your site on a preview link.",
+   "needs_you": "Vercel",
+   "minutes": 10,
+   "file": "runbooks/part-b/B8-website-preview.md",
+   "eric_step": "Step 10",
+   "accounts": []
+  },
+  {
+   "id": "B9",
+   "part": "B",
+   "title": "Brand",
+   "you_get": "Your business explained back and your voice approved.",
+   "needs_you": "20 min of answers",
+   "minutes": 30,
+   "file": "runbooks/part-b/B9-brand.md",
+   "eric_step": "Step 10",
+   "accounts": []
+  },
+  {
+   "id": "B10",
+   "part": "B",
+   "title": "Backup to GitHub",
+   "you_get": "A versioned master copy of your team.",
+   "needs_you": "nothing",
+   "minutes": 10,
+   "file": "runbooks/part-b/B10-backup-to-github.md",
+   "eric_step": "Step 10",
+   "accounts": []
+  },
+  {
+   "id": "B11",
+   "part": "B",
+   "title": "Routines",
+   "you_get": "The marketing jobs you want running.",
+   "needs_you": "choose times",
+   "minutes": 10,
+   "file": "runbooks/part-b/B11-routines.md",
+   "eric_step": "Step 10",
+   "accounts": []
+  },
+  {
+   "id": "B12",
+   "part": "B",
+   "title": "First real work",
+   "you_get": "Hot leads, a site fix, a newsletter, drafts waiting for you.",
+   "needs_you": "nothing",
+   "minutes": 10,
+   "file": "runbooks/part-b/B12-first-real-work.md",
+   "eric_step": "Step 10",
+   "accounts": []
+  },
+  {
+   "id": "B13",
+   "part": "B",
+   "title": "Check in",
+   "you_get": "What now works, and whether to grow.",
+   "needs_you": "5 min",
+   "minutes": 5,
+   "file": "runbooks/part-b/B13-check-in.md",
+   "eric_step": "Step 10",
+   "accounts": []
+  },
+  {
+   "id": "B14",
+   "part": "B",
+   "title": "Grow stage start",
+   "you_get": "Analytics, Social and Courses bots join.",
+   "needs_you": "1 OK",
+   "minutes": 15,
+   "file": "runbooks/part-b/B14-grow-start.md",
+   "eric_step": "Step 10",
+   "accounts": []
+  },
+  {
+   "id": "B15",
+   "part": "B",
+   "title": "Analytics and reporting",
+   "you_get": "Visits, leads and sales every Monday, with the source of each number.",
+   "needs_you": "Google login",
+   "minutes": 30,
+   "file": "runbooks/part-b/B15-analytics.md",
+   "eric_step": "Step 10",
+   "accounts": []
+  },
+  {
+   "id": "B16",
+   "part": "B",
+   "title": "Offer and lead magnet",
+   "you_get": "One clear offer and one opt-in gift that leads to it.",
+   "needs_you": "30 min of answers",
+   "minutes": 40,
+   "file": "runbooks/part-b/B16-offer-and-lead-magnet.md",
+   "eric_step": "Step 10",
+   "accounts": []
+  },
+  {
+   "id": "B17",
+   "part": "B",
+   "title": "Site live at your own domain",
+   "you_get": "Your website on your domain, from your own GitHub and Vercel.",
+   "needs_you": "DNS login",
+   "minutes": 30,
+   "file": "runbooks/part-b/B17-site-live.md",
+   "eric_step": "Step 10",
+   "accounts": []
+  },
+  {
+   "id": "B18",
+   "part": "B",
+   "title": "Lead capture end to end",
+   "you_get": "An opt-in form, and a test lead that flows through the whole system.",
+   "needs_you": "a second email address",
+   "minutes": 30,
+   "file": "runbooks/part-b/B18-lead-capture.md",
+   "eric_step": "Step 10",
+   "accounts": []
+  },
+  {
+   "id": "B19",
+   "part": "B",
+   "title": "Welcome sequence live",
+   "you_get": "3 to 5 welcome emails and follow-up rules.",
+   "needs_you": "approve emails",
+   "minutes": 30,
+   "file": "runbooks/part-b/B19-welcome-sequence.md",
+   "eric_step": "Step 10",
+   "accounts": []
+  },
+  {
+   "id": "B20",
+   "part": "B",
+   "title": "Webinar",
+   "you_get": "A webinar outline, a signup page and reminders.",
+   "needs_you": "30 min",
+   "minutes": 30,
+   "file": "runbooks/part-b/B20-webinar.md",
+   "eric_step": "Step 10",
+   "accounts": []
+  },
+  {
+   "id": "B21",
+   "part": "B",
+   "title": "Pipeline stages and drop-off",
+   "you_get": "Clear stages from lead to client, and where people stop.",
+   "needs_you": "10 min",
+   "minutes": 20,
+   "file": "runbooks/part-b/B21-pipeline-stages.md",
+   "eric_step": "Step 10",
+   "accounts": []
+  },
+  {
+   "id": "B22",
+   "part": "B",
+   "title": "Newsletter and social engine",
+   "you_get": "Content goes out every week without you starting it.",
+   "needs_you": "approve drafts",
+   "minutes": 30,
+   "file": "runbooks/part-b/B22-content-engine.md",
+   "eric_step": "Step 10",
+   "accounts": []
+  },
+  {
+   "id": "B23",
+   "part": "B",
+   "title": "Course (optional)",
+   "you_get": "Your first course outlined and on its way.",
+   "needs_you": "30 min",
+   "minutes": 30,
+   "file": "runbooks/part-b/B23-course.md",
+   "eric_step": "Step 10",
+   "accounts": []
+  },
+  {
+   "id": "B24",
+   "part": "B",
+   "title": "First campaign",
+   "you_get": "Your first real campaign launched and one funnel test running.",
+   "needs_you": "approve",
+   "minutes": 30,
+   "file": "runbooks/part-b/B24-first-campaign.md",
+   "eric_step": "Step 10",
+   "accounts": []
+  },
+  {
+   "id": "B25",
+   "part": "B",
+   "title": "Grow routines",
+   "you_get": "The new weekly jobs running, each in one place.",
+   "needs_you": "choose times",
+   "minutes": 10,
+   "file": "runbooks/part-b/B25-routines-2.md",
+   "eric_step": "Step 10",
+   "accounts": []
+  },
+  {
+   "id": "B26",
+   "part": "B",
+   "title": "90-day plan and final check",
+   "you_get": "The full system live, and your next 90 days.",
+   "needs_you": "30 min",
+   "minutes": 30,
+   "file": "runbooks/part-b/B26-ninety-day-plan.md",
+   "eric_step": "Step 10",
+   "accounts": []
+  }
+ ],
+ "accounts": {
+  "email": {
+   "what": "Your email login (Gmail or Outlook), for every inbox you use",
+   "signup": "",
+   "first_needed": "A3"
+  },
+  "calendar": {
+   "what": "Your calendar login (Google or Outlook), for every calendar",
+   "signup": "",
+   "first_needed": "A4"
+  },
+  "drive": {
+   "what": "Your Google Drive or Dropbox login",
+   "signup": "",
+   "first_needed": "A5"
+  },
+  "whatsapp": {
+   "what": "Your phone with WhatsApp, to scan one code (optional)",
+   "signup": "",
+   "first_needed": "A6"
+  },
+  "recorder": {
+   "what": "Your call recorder login: Otter, Fireflies or Zoom (optional)",
+   "signup": "",
+   "first_needed": "A7"
+  },
+  "resend": {
+   "what": "A Resend account for newsletters and sequences: free to start, about 2 minutes",
+   "signup": "https://resend.com/signup",
+   "first_needed": "B1"
+  },
+  "dns": {
+   "what": "The login where you bought your web address (Cloudflare, GoDaddy, Hostinger and so on)",
+   "signup": "",
+   "first_needed": "B1"
+  },
+  "github": {
+   "what": "A free GitHub account: where your website's files live, about 3 minutes",
+   "signup": "https://github.com/signup",
+   "first_needed": "B2"
+  },
+  "vercel": {
+   "what": "A free Vercel account: puts your website online. Choose 'Continue with GitHub'",
+   "signup": "https://vercel.com/signup",
+   "first_needed": "B3"
+  },
+  "google": {
+   "what": "The Google account you want Analytics and Search Console under",
+   "signup": "",
+   "first_needed": "B5"
+  },
+  "crm": {
+   "what": "Your CRM login (Attio, HighLevel or Keap)",
+   "signup": "",
+   "first_needed": "B6"
+  }
+ }
+}

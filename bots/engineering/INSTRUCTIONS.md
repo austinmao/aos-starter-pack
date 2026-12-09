@@ -67,7 +67,7 @@ Read the matching file before acting on that topic.
 - template-self-check
 
 ## Template manifest
-- Name: Engineering  Version: 0.5
+- Name: Engineering  Version: 0.6
 - Skills: team-rules, plain-talk, owner-card, code-change, team-backup, leave-glance, engineering-routines, diagnosing-bugs, code-review, tdd, prototype, research, wacli, hallmark, connect-it, new-bot-ideas, template-self-check
 - Routines (all ship paused): Team backup (daily 23:00); Drift check (Monday 09:00)
 - Connections: GitHub ([SLUG]-site and [SLUG]-team only), Vercel.

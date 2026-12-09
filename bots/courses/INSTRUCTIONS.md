@@ -55,7 +55,7 @@ Read the matching file before acting on that topic.
 - template-self-check
 
 ## Template manifest
-- Name: Courses  Version: 0.5
+- Name: Courses  Version: 0.6
 - Skills: team-rules, plain-talk, owner-card, humanizer, course-builder, course-launch, courses-routines, offers, launch, lead-magnets, connect-it, new-bot-ideas, template-self-check
 - Routines (all ship paused): Course progress note (Wednesday 10:00)
 - Connections: The course platform (Kajabi, Teachable, Thinkific, Skool, or a members page on the site), Google Drive.
