@@ -2,6 +2,9 @@
 
 One line per change: `bot or skill: what changed`. The Factory reads this each Monday.
 
+## v0.6.1
+- Drive share fix (Austin, 8 Dec): Business Freedom's Drive folder share for brand files (B3c) now goes to austin@getglance.com. team@mail.getglance.com is not a Google account, so Drive could not share with it. The handoff email in B2 is unchanged.
+
 ## v0.6.0
 - updates arrive by themselves: new VERSION file. AOS Lead checks it on every "continue", at each sitting and on each keep-going run (skill pack-updates, rewritten); it updates itself between sub-steps and Factory updates the other bots (snapshot, update, team-audit). Finished steps are never redone; the owner gets one line.
 - one step list: steps/STEPS.json is the single source; scripts/build_steps.py generates handoffs/TASKS.md, handoffs/HAVE-THESE-READY.md, the runbooks/README.md step table and dashboard/steps.js. Each step carries the matching step of the Grok Bot Team Program letter (eric_step).
